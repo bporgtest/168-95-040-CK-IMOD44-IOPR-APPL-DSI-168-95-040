@@ -1,0 +1,750 @@
+waS5iaW5nLm5ldIIOKi5iaW5nYXBpcy5jb22CD2JpbmdzYW5kYm94LmNvbYIWZmVlZGJhY2subWljcm9zb2Z0LmNvbYIbaW5zZXJ0bWVkaWEuYmluZy5vZmZpY2UubmV0gg5yLmJhdC5iaW5nLmNvbYIQKi5yLmJhdC5iaW5nLmNvbYIPKi5kaWN0LmJpbmcuY29tgg4qLnNzbC5iaW5nLmNvbYIQKi5hcHBleC5iaW5nLmNvbYIWKi5wbGF0Zm9ybS5jbi5iaW5nLmNvbYINd3AubS5iaW5nLmNvbYIMKi5tLmJpbmcuY29tgg9nbG9iYWwuYmluZy5jb22CEXdpbmRvd3NzZWFyY2guY29tgg5zZWFyY2gubXNuLmNvbYIRKi5iaW5nc2FuZGJveC5jb22CGSouYXBpLnRpbGVzLmRpdHUubGl2ZS5jb22CGCoudDAudGlsZXMuZGl0dS5saXZlLmNvbYIYKi50MS50aWxlcy5kaXR1LmxpdmUuY29tghgqLnQyLnRpbGVzLmRpdHUubGl2ZS5jb22CGCoudDMudGlsZXMuZGl0dS5saXZlLmNvbYILM2QubGl2ZS5jb22CE2FwaS5zZWFyY2gubGl2ZS5jb22CFGJldGEuc2VhcmNoLmxpdmUuY29tghVjbndlYi5zZWFyY2gubGl2ZS5jb22CDWRpdHUubGl2ZS5jb22CEWZhcmVjYXN0LmxpdmUuY29tgg5pbWFnZS5saXZlLmNvbYIPaW1hZ2VzLmxpdmUuY29tghFsb2NhbC5saXZlLmNvbS5hdYIUbG9jYWxzZWFyY2gubGl2ZS5jb22CFGxzNGQuc2VhcmNoLmxpdmUuY29tgg1tYWlsLmxpdmUuY29tghFtYXBpbmRpYS5saXZlLmNvbYIObG9jYWwubGl2ZS5jb22CDW1hcHMubGl2ZS5jb22CEG1hcHMubGl2ZS5jb20uYXWCD21pbmRpYS5saXZlLmNvbYINbmV3cy5saXZlLmNvbYIcb3JpZ2luLmNud2ViLnNlYXJjaC5saXZlLmNvbYIWcHJldmlldy5sb2NhbC5saXZlLmNvbYIPc2VhcmNoLmxpdmUuY29tghJ0ZXN0Lm1hcHMubGl2ZS5jb22CDnZpZGVvLmxpdmUuY29tgg92aWRlb3MubGl2ZS5jb22CFXZpcnR1YWxlYXJ0aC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0qLm1tLmJpbmcubmV0gg4qLmFwaS5iaW5nLmNvbYINKi5jbi5iaW5nLm5ldIINKi5jbi5iaW5nLmNvbYIQc3NsLWFwaS5iaW5nLmNvbYIQc3NsLWFwaS5iaW5nLm5ldIIOKi5hcGkuYmluZy5uZXSCDiouYmluZ2FwaXMuY29tgg9iaW5nc2FuZGJveC5jb22CFmZlZWRiYWNrLm1pY3Jvc29mdC5jb22CG2luc2VydG1lZGlhLmJpbmcub2ZmaWNlLm5ldIIOci5iYXQuYmluZy5jb22CECouci5iYXQuYmluZy5jb22CDyouZGljdC5iaW5nLmNvbYIOKi5zc2wuYmluZy5jb22CECouYXBwZXguYmluZy5jb22CFioucGxhdGZvcm0uY24uYmluZy5jb22CDXdwLm0uYmluZy5jb22CDCoubS5iaW5nLmNvbYIPZ2xvYmFsLmJpbmcuY29tghF3aW5kb3dzc2VhcmNoLmNvbYIOc2VhcmNoLm1zbi5jb22CESouYmluZ3NhbmRib3guY29tghkqLmFwaS50aWxlcy5kaXR1LmxpdmUuY29tghgqLnQwLnRpbGVzLmRpdHUubGl2ZS5jb22CGCoudDEudGlsZXMuZGl0dS5saXZlLmNvbYIYKi50Mi50aWxlcy5kaXR1LmxpdmUuY29tghgqLnQzLnRpbGVzLmRpdHUubGl2ZS5jb22CCzNkLmxpdmUuY29tghNhcGkuc2VhcmNoLmxpdmUuY29tghRiZXRhLnNlYXJjaC5saXZlLmNvbYIVY253ZWIuc2VhcmNoLmxpdmUuY29tgg1kaXR1LmxpdmUuY29tghFmYXJlY2FzdC5saXZlLmNvbYIOaW1hZ2UubGl2ZS5jb22CD2ltYWdlcy5saXZlLmNvbYIRbG9jYWwubGl2ZS5jb20uYXWCFGxvY2Fsc2VhcmNoLmxpdmUuY29tghRsczRkLnNlYXJjaC5saXZlLmNvbYINbWFpbC5saXZlLmNvbYIRbWFwaW5kaWEubGl2ZS5jb22CDmxvY2FsLmxpdmUuY29tgg1tYXBzLmxpdmUuY29tghBtYXBzLmxpdmUuY29tLmF1gg9taW5kaWEubGl2ZS5jb22CDW5ld3MubGl2ZS5jb22CHG9yaWdpbi5jbndlYi5zZWFyY2gubGl2ZS5jb22CFnByZXZpZXcubG9jYWwubGl2ZS5jb22CD3NlYXJjaC5saXZlLmNvbYISdGVzdC5tYXBzLmxpdmUuY29tgg52aWRlby5saXZlLmNvbYIPdmlkZW9zLmxpdmUuY29tghV2aXJ0dWFsZWFydGgubGl2ZS5jb22CDHdhcC5saXZlLmNvbYISd2VibWFzdGVyLmxpdmUuY29tghV3d3cubG9jYWwubGl2ZS5jb20uYXWCFHd3dy5tYXBzLmxpdmUuY29tLmF1ghN3ZWJtYXN0ZXJzLmxpdmUuY29tghhlY24uZGV2LnZpcnR1YWxlYXJ0aC5uZXSCDHd3dy5iaW5nLmNvbTAMBgNVHRMBAf8EAjAAMIHxBgNVHR8EgekwgeYwgeOggeCggd2GbGh0dHA6Ly93d3cubWljcm9zb2Z0LmNvbS9wa2lvcHMvY3JsL3BhcnRpdGlvbi9NaWNyb3NvZnQlMjBUTFMlMjBHMiUyMFJTQSUyMENBJTIwT0NTUCUyMDAyX1BhcnRpdGlvbjAwMDU5LmNybIZtaHR0cDovL2NybDIubWljcm9zb2Z0LmNvbS9wa2lvcHMvY3JsL3BhcnRpdGlvbi9NaWNyb3NvZnQlMjBUTFMlMjBHMiUyMFJTQSUyMENBJTIwT0NTUCUyMDAyX1BhcnRpdGlvbjAwMDU5LmNybDBmBgNVHSAEXzBdMAgGBmeBDAECAjBRBgwrBgEEAYI3TIN9AQEwQTA/BggrBgEFBQcCARYzaHR0cDovL3d3dy5taWNyb3NvZnQuY29tL3BraW9wcy9Eb2NzL1JlcG9zaXRvcnkuaHRtMB8GA1UdIwQYMBaAFLgvM6Z8UU9/Hy3VyBVCOKSyDo8vMBMGA1UdJQQMMAoGCCsGAQUFBwMBMA0GCSqGSIb3DQEBDAUAA4ICAQAFp+tClHUlTVnhCSeZJqxY0RWCUgCGi3g7jtAAKWRcxAM9IAeXbxDnDX1EaXnRcvEe1xF5vszUhllqnS0D9crjxFc1eXh1uIwjZZPRkXPU1mRdlsLDIEWO5TSBKA9yI+NK/kVw4Naey4jyf5beGHCMjAIYI8FrJjYCY9Mx0OvFsDMu9yxsqyojodex1AqiGdqoFoO/fM+Lwx7869mPWb9OyLj2WERjZBctvU5CenOtHPhC7CjqAkU0PqHLyYsj9sGGpA6vPkbS7d8pABxiM5rkCBqnoycU1AFx1rGS6OzQoceoezScZO7NDJTpsqWFa7bJhLCu+6WFd7Ns0g24gPPbP9B2M7RYRemwq+KNWUlSnrjaZVhZcERlwVlEaSZCALkK9wcPvYc7rqk9bvGJzRsrzJzgm0t92DNxN4zziC8thGDhxauADB0KNu7P+aextWE3bHGyV9HIlxev0u96GjI301jOcBqAdt+DbGutfjb0+cZgvtnkGRo9ce0XIEP6uYTGrJukDqF/TbetjN/KPoQa2bM3Drg72bBSXLgqfIs1iIYSuNzHrKdL88sEktN/jAoh/1MJKZizKm6inmWMy+Ffdi2pv6swZVrzju9fTbPd5S6+KCRi4mg78Gu40pTwBSBwBz5XCM0u6kgxNoAxZXau2rKV3OD1QkhVQSKsk5VOS2YKMiaRXE/7uyCJhaYy3wW9w5eaVCJM1YWJaWtuluqDAAAAAAAAB7wwgge4MIIFoKADAgECAhMzAAAADElkoW9EIDsiAAAAAAAMMA0GCSqGSIb3DQEBDAUAMFExCzAJBgNVBAYTAlVTMR4wHAYDVQQKExVNaWNyb3NvZnQgQ29ycG9yYXRpb24xIjAgBgNVBAMTGU1pY3Jvc29mdCBUTFMgUlNBIFJvb3QgRzIwHhcNMjUwODAxMjAwMzAwWhcNMjkwNjAzMjAwMzAwWjBXMQswCQYDVQQGEwJVUzEeMBwGA1UEChMVTWljcm9zb2Z0IENvcnBvcmF0aW9uMSgwJgYDVQQDEx9NaWNyb3NvZnQgVExTIEcyIFJTQSBDQSBPQ1NQIDAyMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAsV/Jj2zCEZ0tRrfXCy1HP3PkqDucNvFoIEVAXnBhSsxJlx7IFpKzLXeYbTx2HCCKwy8MY5+/r2sHBhqH4wqQ1pQA3uAddPXFzjg1kyD5CFpmqNuzIDSdQ4VFEggXcKWuC4Oq20TI62hHVZqEXdmpGMJShqEfYkBlrtTzXjrykV7bWtu1pE4FYpjs3RWhr4UnxkusMqzCaKbMydJ9N2vGEJAFeSK8Y+bZftnDEIyScW194nYUPQqLyyNgELgYGXbE4qF22gHNg70B7dgYr1dC7g2FrqmSGHnLATPGToJsRNYp9M/GUX7hkWL4jKjq2vlAoFjIeG6aOtRA51AYyZke6kI+Z753BYucGwi2EzzlwTynjKKvSaGRRWUxmAPA9SG7xA/fHgMWpb44eWram4Tlo5dfh3fKlv+7UfjvISTC4rV8OXtE5WLJFogc2xMi7Pi2sRwAVU4+lnrcDAUcjeNeIwAtW//iVYBBhTaVMPWZk7du5jRFvDOVhnMKKZXBl1fV1u6fwXTDxaBiPnfSvW0Q42mLfqhRsNhKw0G+qE/aasNYJRYcWTytDXXcsT9VHNF2C4jnojElA3tRTFkrN/6VJFRCq7onXzvhBy92oMDLy3aRHp2m5/1KQOLUj6E9uoZEnWnYGSOLX6GD5WVXi03WfKRjKmRDVEeFLwSwqsEvSj8CAwEAAaOCAoEwggJ9MA4GA1UdDwEB/wQEAwIBhjAQBgkrBgEEAYI3FQEEAwIBADAdBgNVHQ4EFgQUuC8zpnxRT38fLdXIFUI4pLIOjy8wEwYDVR0gBAwwCjAIBgZngQwBAgIwEwYDVR0lBAwwCgYIKwYBBQUHAwEwGQYJKwYBBAGCNxQCBAweCgBTAHUAYgBDAEEwEgYDVR0TAQH/BAgwBgEB/wIBADAfBgNVHSMEGDAWgBTekYZIt6ExWTHxS18HqdyIedqodjCBqwYDVR0fBIGjMIGgMIGdoIGaoIGXhklodHRwOi8vd3d3Lm1pY3Jvc29mdC5jb20vcGtpb3BzL2NybC9NaWNyb3NvZnQlMjBUTFMlMjBSU0ElMjBSb290JTIwRzIuY3JshkpodHRwOi8vY3JsMi5taWNyb3NvZnQuY29tL3BraW9wcy9jcmwvTWljcm9zb2Z0JTIwVExTJTIwUlNBJTIwUm9vdCUyMEcyLmNybDCCARAGCCsGAQUFBwEBBIIBAjCB/zBjBggrBgEFBQcwAoZXaHR0cDovL3d3dy5taWNyb3NvZnQuY29tL3BraW9wcy9jZXJ0cy9NaWNyb3NvZnQlMjBUTFMlMjBSU0ElMjBSb290JTIwRzIlMjAtJTIweHNpZ24uY3J0MGkGCCsGAQUFBzAChl1odHRwOi8vY2Fpc3N1ZXJzLm1pY3Jvc29mdC5jb20vcGtpb3BzL2NlcnRzL01pY3Jvc29mdCUyMFRMUyUyMFJTQSUyMFJvb3QlMjBHMiUyMC0lMjB4c2lnbi5jcnQwLQYIKwYBBQUHMAGGIWh0dHA6Ly9vbmVvY3NwLm1pY3Jvc29mdC5jb20vb2NzcDANBgkqhkiG9w0BAQwFAAOCAgEAIa6yqAzzNdhOIdM2+sNeqhsUj2AYXV02CRkiLPI00jwQyIb9+rtuEPBuiTFkfbEMh+g2C0YjyvzwNfx1BXdpSbTsgpaW7+pX1Uk7yAXn8bLEeuDEK9b8hcGgk2ccYvIJYfqsmO7AbdwYg9imU0xR9GfIYKRJhHWpxFbQPHk5OH8mWtcDLv9QkgFT0I5ICUq/UA+vj0JjPiJiXbmVr60SidaRUTapkeudG4LHI5HuZiVBYojN2RBWcKGay/OMSOCRbeq/h0ca9qd9R4qWi763S2bgwHuubbCZNXjJ0AIgTMoOdXjTA3PskUcCAnoq0YOTwp+EiTU2faJE/HOjfgQgFYv265QToLeV7TvDdnUugAEQna9gwo8VVTAbu/gDX5jlBC0asaz02ukcDpAY6Q7Kk8jIen+GhnYandaTI3lRc0MokgaYT9yUZC3zr8rcypn1GLDCcdgzT4g78pOKc1NJtb5mEyAXGSL9SDnmQsDfdvhP5xPodRdavnIz2IsBbejLFMiGV3WcPl6wy3vRs0XtaAtbQAC3GTGENgOYpDejIeusY9lYvPg3vDEcJlvIdsOCMLKI9i6OmqxDp/G2FqVC2RXrJy4Ys/axmFK/z2bJ9KB8eTC1yvttEvSbLRH3gJed5CGpxcbe6d1HCWCKRT2B+K5NpkaHxWahAcZUyKpW1cRmCjImkVxP+7sgiYWmMt8FvcOXmlQiTNWFiWlrbpbqgwAAAAAAAAWNMIIFiTCCBHGgAwIBAgIQCwxrLEZpF7BHc8ZH1K/AyDANBgkqhkiG9w0BAQwFADBhMQswCQYDVQQGEwJVUzEVMBMGA1UEChMMRGlnaUNlcnQgSW5jMRkwFwYDVQQLExB3d3cuZGlnaWNlcnQuY29tMSAwHgYDVQQDExdEaWdpQ2VydCBHbG9iYWwgUm9vdCBHMjAeFw0yNTA1MjEwMDAwMDBaFw0yOTA2MTkyMzU5NTlaMFExCzAJBgNVBAYTAlVTMR4wHAYDVQQKExVNaWNyb3NvZnQgQ29ycG9yYXRpb24xIjAgBgNVBAMTGU1pY3Jvc29mdCBUTFMgUlNBIFJvb3QgRzIwggIiMA0GCSqGSIb3DQEBAQUAA4ICDwAwggIKAoICAQDf6oufR+EoEHGvQdYZ25JX3mur5i7erTpgg7cTmKxbuTILe+ufcidrXUCrvhgGk7IN0hLtuHT1fy/qqBeU9jMWV4reIHwh3bfarN5OZLBazUt18+8CZE3tUtqjjwTokfjX+z8Z/U5FOV7oKcPW8mevswCUwY3h8EoYmDn6wAmEM0EFAwWr9HXhU6UhklxETOZgV6SQApfH1diTBDJK7YVR7dbFuqA/Noovb0w5qARpIoQ7dRT32T60qdAHQTiBfkZIHegZ5nC4oKoY3XK/fn21bE4ZcBGEBBOB1GL9nGvxHN3/7Kfg5seNMUu/8mszzNGMtv6xG6NKqF8OfzF2OD8HR2wBqKylFNqCsF8fbLyJGsASKst7lx8oLjEWilNMdWb5fQHWwmCqZY8xnnLLzJst5UQZk1erbo7C2S5lsHIt56HDoX5JHVln1gnUGBJtwJVFeMnxYGrk9u4GJDtzSloRwj6XYcB47u8TpzDiSjgt7lgXEyC3NirfCzK0wjixkd0SsEW2fMCxHWKhnd1xEhWWAZ0KCfWx3bPZ4DhCNPZptsOvFnP+1EP4Q+RY+U+z8+zWPZQ6QDgVqwyG0GTOGmPohJRVCVq2BLbRPpoVx2QRgNAbgg5N/0WesmUHJR/bmsjG7NZbhVAEnxzLXSCCZ5554t/o8uhvxCByMIblnXUnNQIDAQABo4IBSzCCAUcwDwYDVR0TAQH/BAUwAwEB/zAdBgNVHQ4EFgQU3pGGSLehMVkx8UtfB6nciHnaqHYwHwYDVR0jBBgwFoAUTiJUIBiV5uNu5g/6+rkS7QYXjzkwDgYDVR0PAQH/BAQDAgGGMBMGA1UdJQQMMAoGCCsGAQUFBwMBMHYGCCsGAQUFBwEBBGowaDAkBggrBgEFBQcwAYYYaHR0cDovL29jc3AuZGlnaWNlcnQuY29tMEAGCCsGAQUFBzAChjRodHRwOi8vY2FjZXJ0cy5kaWdpY2VydC5jb20vRGlnaUNlcnRHbG9iYWxSb290RzIuY3J0MEIGA1UdHwQ7MDkwN6A1oDOGMWh0dHA6Ly9jcmwzLmRpZ2ljZXJ0LmNvbS9EaWdpQ2VydEdsb2JhbFJvb3RHMi5jcmwwEwYDVR0gBAwwCjAIBgZngQwBAgIwDQYJKoZIhvcNAQEMBQADggEBAAu8tCs3dMVLpzYCNsav4RPMipqXG/zjRIzuVADl5EEaRvALdjT/mVViNaqtipwMWmLMQ8DL6kodvWsdr7EZJWac93luWyWAJIGFx3ktNV9CCXjtn+Jl1cQgUIIQj2o67RiOSImrpgn44YD8BnUWJyVaj7g6cGwYR/Bj9FMO2RU1IPORPRMBoOL6JAhFVnfRZ6kxQtBX/xomvsVD2FepY/+v8zrY9ntLEKKXoc9mvmdnCfm1TOerGSu/Ij193sb372M4LN1WxPkJUtrf44hv1W1r9whBL44+hjGf8XxK9dZhpEZGKO9XurBvktjSdyXte6YpzjtyeRHU4KdUbTUrpHpmCjImkVxP+7sgiYWmMt8FvcOXmlQiTNWFiWlrbpbqgwAAAAAAAAOSMIIDjjCCAnagAwIBAgIQAzrx5qcRqaC7KGSxHQn65TANBgkqhkiG9w0BAQsFADBhMQswCQYDVQQGEwJVUzEVMBMGA1UEChMMRGlnaUNlcnQgSW5jMRkwFwYDVQQLExB3d3cuZGlnaWNlcnQuY29tMSAwHgYDVQQDExdEaWdpQ2VydCBHbG9iYWwgUm9vdCBHMjAeFw0xMzA4MDExMjAwMDBaFw0zODAxMTUxMjAwMDBaMGExCzAJBgNVBAYTAlVTMRUwEwYDVQQKEwxEaWdpQ2VydCBJbmMxGTAXBgNVBAsTEHd3dy5kaWdpY2VydC5jb20xIDAeBgNVBAMTF0RpZ2lDZXJ0IEdsb2JhbCBSb290IEcyMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAuzfNNNx7a8myaJCtSnX/RrohCgiN9RlUyfuI2/Ou8jqJkTx65qsGGmvPrC3oXgkkRLpimn7Wo6h+4FR1IAWsULecYxpsMNzaHxmx1x7e/dfgy5SDN67sH0NO3Xss0r0upS/kqbitOtSZpLYl6ZtrAGCSYP9PIUkY92eQq2EGnI/yuum06ZIya7XzV+hdG82MHauVBJVJ8zUtluNJbd134/tJS7SsVQepj5WztCO7TG1F8PapspUwtP1MVYwnSlcUfIKdzXOS0xZKBgyMUNGPHgm+F6HmIcr9g+UQvIOlCsRnKPZzFBQ9RnbDhxSJITRNrw9FDKZJobq7nMWxM4MphQIDAQABo0IwQDAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBhjAdBgNVHQ4EFgQUTiJUIBiV5uNu5g/6+rkS7QYXjzkwDQYJKoZIhvcNAQELBQADggEBAGBnKJRvDkhj6zHd6mcY1Yl9PMWLSn/pvtsrF9+wX3N3KjITOYFnQoQj8kVnNeyIv/iPsGEMNKSuIEyExtv4NeF22d+mQrvHRAiGfzZ0JFrabA0UWTW98kndth/Jsw1HKj2ZL7tcu7XUIOGZX1NGFdtom/DzMNU+MeKNhJ7jitralj41E6Vf8PlwUHBHQRFXGU7Aj64GxJUTFy8bJZ918rGOmaFvE7FBcf6IKshPECBV1/MUReXgRPTqh5Uykw7+U0b6LJ3/iyK5S9kJRaTepLiaWN0bfVKfjllDiIGknibVb63dDcY3fe0Dkhvld1927jyNxF1WW6LZZm6zNTflMrYAA2YKMiaRXE/7uyCJhaYy3wW9w5eaVCJM1YWJaWtuluqDAAAAAAAADiIwgg4eMIIMBqADAgECAhNBACDCr0C8rChc3SqaAAAAIMKvMA0GCSqGSIb3DQEBDAUAMFcxCzAJBgNVBAYTAlVTMR4wHAYDVQQKExVNaWNyb3NvZnQgQ29ycG9yYXRpb24xKDAmBgNVBAMTH01pY3Jvc29mdCBUTFMgRzIgUlNBIENBIE9DU1AgMDIwHhcNMjYwNTAzMDMxMzU1WhcNMjYxMDMwMDMxMzU1WjBjMQswCQYDVQQGEwJVUzELMAkGA1UECBMCV0ExEDAOBgNVBAcTB1JlZG1vbmQxHjAcBgNVBAoTFU1pY3Jvc29mdCBDb3Jwb3JhdGlvbjEVMBMGA1UEAxMMd3d3LmJpbmcuY29tMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA1K0M9SDwLT8ZdMnva0ImrHR4OozpG3qX0HtElDkTQMEF1Hn4Xrwcy0gB6hAobaGiYW8IDviU9sSr54Gj7XWqQM2MGTvDj3hMwG33si/Mj206mRvyPXdhBGqH7qliMv0/O7W42l+QqOGiSwNqc+nubLDASGiJHqM7wXuSara0RiCVm6WMPwCyVbpO+ZLViFcjvBDTPHbqWmhpbcPKcSrt6pnaEBtcJrkZFyoPRwIbmheBMA+wxH+LO5fDu56dbPu4QkFuBR2qpaBpRquZSxOfJ+uMTvr3BRxPqgKgbokRB71SXYQC+NJdjWfJwQQRMvpapbhtYEq/EocNbYHWYjUcmQIDAQABo4IJ1TCCCdEwggF/BgorBgEEAdZ5AgQCBIIBbwSCAWsBaQB3ANdtfRDRp/V3wsfpX9cAv/mCyTNaZeHQswFzF8DIxWl3AAABnevdRa8AAAQDAEgwRgIhAKv8WCR++jBcxucN+hw83QG7YtYTqYmZdUqu5y2uicYtAiEA9Thb0RYXoPCxc4exf5h8NF3SjVDZk9HLphCIV1lexhkAdwDCMX5XRRmjRe5/ON6ykEHrx8IhWiK/f9W1rXaa2Q5SzQAAAZ3r3UW6AAAEAwBIMEYCIQDRBgQh73arjusCkchrhJJJNoa9Rv5/siJAWIi/1ExKFAIhALu6TPcutAxCx2n8VvXWRsQ28bqNIw5Ekdmd/n3AGlKjAHUAyKPEf8ezrbk1awE/anoSbeM6TkOlxkb5l605dZkdz5oAAAGd691F3wAABAMARjBEAiAIhFU4xuTokqhT+w8PwxoAO6zvp/29KgqAvVkWnGHFMAIgZbVB2Kds52JrV8SANQCi1+KRCQc+b12bbFQSE3n57jcwGwYJKwYBBAGCNxUKBA4wDDAKBggrBgEFBQcDATA8BgkrBgEEAYI3FQcELzAtBiUrBgEEAYI3FQiHvdcbgefrRoKBnS6O0AyH8NodXYPpw2eCtKNMAgFkAgEgMIIBCwYIKwYBBQUHAQEEgf4wgfswYQYIKwYBBQUHMAKGVWh0dHA6Ly93d3cubWljcm9zb2Z0LmNvbS9wa2lvcHMvY2VydHMvTWljcm9zb2Z0JTIwVExTJTIwRzIlMjBSU0ElMjBDQSUyME9DU1AlMjAwMi5jcnQwZwYIKwYBBQUHMAKGW2h0dHA6Ly9jYWlzc3VlcnMubWljcm9zb2Z0LmNvbS9wa2lvcHMvY2VydHMvTWljcm9zb2Z0JTIwVExTJTIwRzIlMjBSU0ElMjBDQSUyME9DU1AlMjAwMi5jcnQwLQYIKwYBBQUHMAGGIWh0dHA6Ly9vbmVvY3NwLm1pY3Jvc29mdC5jb20vb2NzcDAdBgNVHQ4EFgQUNOv5S2x7/wjqXsBjr0fBBaZo/NkwDgYDVR0PAQH/BAQDAgWgMIIFEQYDVR0RBIIFCDCCBQSCEyoucGxhdGZvcm0uYmluZy5jb22CCiouYmluZy5jb22CCGJpbmcuY29tghZpZW9ubGluZS5taWNyb3NvZnQuY29tghMqLndpbmRvd3NzZWFyY2guY29tghljbi5pZW9ubGluZS5taWNyb3NvZnQuY29tghEqLm9yaWdpbi5iaW5nLmNvbYINKi5tbS5iaW5nLm5ldIIOKi5hcGkuYmluZy5jb22CDSouY24uYmluZy5uZXSCDSouY24uYmluZy5jb22CEHNzbC1hcGkuYmluZy5jb22CEHNzbC1hcGkuYmluZy5uZXSCDiouYXBpLmJpbmcubmV0gg4qLmJpbmdhcGlzLmNvbYIPYmluZ3NhbmRib3guY29tghZmZWVkYmFjay5taWNyb3NvZnQuY29tghtpbnNlcnRtZWRpYS5iaW5nLm9mZmljZS5uZXSCDnIuYmF0LmJpbmcuY29tghAqLnIuYmF0LmJpbmcuY29tgg8qLmRpY3QuYmluZy5jb22CDiouc3NsLmJpbmcuY29tghAqLmFwcGV4LmJpbmcuY29tghYqLnBsYXRmb3JtLmNuLmJpbmcuY29tgg13cC5tLmJpbmcuY29tggwqLm0uYmluZy5jb22CD2dsb2JhbC5iaW5nLmNvbYIRd2luZG93c3NlYXJjaC5jb22CDnNlYXJjaC5tc24uY29tghEqLmJpbmdzYW5kYm94LmNvbYIZKi5hcGkudGlsZXMuZGl0dS5saXZlLmNvbYIYKi50MC50aWxlcy5kaXR1LmxpdmUuY29tghgqLnQxLnRpbGVzLmRpdHUubGl2ZS5jb22CGCoudDIudGlsZXMuZGl0dS5saXZlLmNvbYIYKi50My50aWxlcy5kaXR1LmxpdmUuY29tggszZC5saXZlLmNvbYITYXBpLnNlYXJjaC5saXZlLmNvbYIUYmV0YS5zZWFyY2gubGl2ZS5jb22CFWNud2ViLnNlYXJjaC5saXZlLmNvbYINZGl0dS5saXZlLmNvbYIRZmFyZWNhc3QubGl2ZS5jb22CDmltYWdlLmxpdmUuY29tgg9pbWFnZXMubGl2ZS5jb22CEWxvY2FsLmxpdmUuY29tLmF1ghRsb2NhbHNlYXJjaC5saXZlLmNvbYIUbHM0ZC5zZWFyY2gubGl2ZS5jb22CDW1haWwubGl2ZS5jb22CEW1hcGluZGlhLmxpdmUuY29tgg5sb2NhbC5saXZlLmNvbYINbWFwcy5saXZlLmNvbYIQbWFwcy5saXZlLmNvbS5hdYIPbWluZGlhLmxpdmUuY29tgg1uZXdzLmxpdmUuY29tghxvcmlnaW4uY253ZWIuc2VhcmNoLmxpdmUuY29tghZwcmV2aWV3LmxvY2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 request-method GET request-Accept-Encoding gzip, deflate, br, zstd response-head HTTP/2 200 
+cache-control: private,max-age=60
+content-type: application/javascript; charset=utf-8
+content-encoding: br
+vary: Accept-Encoding
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+cross-origin-resource-policy: cross-origin
+x-cache: CONFIG_NOCACHE
+accept-ch: Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Full-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform, Sec-CH-UA-Platform-Version
+x-msedge-ref: Ref A: 7A739DAA4F884EA6985C52AFA5540437 Ref B: CHI261140513023 Ref C: 2026-06-22T19:18:09Z
+date: Mon, 22 Jun 2026 19:18:09 GMT
+X-Firefox-Spdy: h2
+ original-response-headers cache-control: private,max-age=60
+content-type: application/javascript; charset=utf-8
+content-encoding: br
+vary: Accept-Encoding
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+cross-origin-resource-policy: cross-origin
+x-cache: CONFIG_NOCACHE
+accept-ch: Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Full-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform, Sec-CH-UA-Platform-Version
+x-msedge-ref: Ref A: 7A739DAA4F884EA6985C52AFA5540437 Ref B: CHI261140513023 Ref C: 2026-06-22T19:18:09Z
+date: Mon, 22 Jun 2026 19:18:09 GMT
+X-Firefox-Spdy: h2
+ ctid 2 net-response-time-onstart 16 net-response-time-onstop 16   ]                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        ≥bR{E”y√π¯8ÑÃ⁄êZÚ‘v≥OÕ^/Ú`‰ûvF+æL≈˛«ÊZm4≥–¡0!Sèﬁx5õN¥Á†Û‚–æâUJzΩπL†÷<O4‰!ùıaÇ¢%~?¿`45@s«åÁÅ¸>¶Ø…≤ù?≤¡Å˛>˛w≥>ÒXtYJÏ4Ó>KπSvzÄùM$%¶’‚1W£üßÁÊ,ÙX=~k#LKg÷®’ìﬂ≠ª|ÔjÚJ∆ﬁ≈è≤#_ï %ã¢02^éNà◊ùj¸≤Txú∏'“ïJQ≈ø¢ãd°KfÜÊ¿⁄£ﬂç◊÷§¯π•‹–°NàÅÇÌ’m	ÿ;˛yÒ{XÎècuß©}Ωõ—fîg‡s<Ñ˚Æ≥,å¯H¨‹¢éV&ch>¯y¨MM^~òÌ’”ö}›|'“©¨∑Æì¯?•:tÁYÌ
+ˆÖT≥íÁmcªøÌ‘•≥ƒ8ÑƒlD∫ÁT∑–üyß|æD2„«(ãñÚÉú‹˛wdwÕ	$(‚Èç$íj$o$zì§J¿{ﬁ«∫‡fŸgÌ¬!‚–ô¥X1Éùb[–Õ\ΩÉ·_IÅ±Ô]”ÿ4„a8¢_7Üs®⁄Í	Fgà¿¬î#ëlõ–_H˝ùΩø+0?»Ô€Î∏Úi5‹Ωãòô@§ßΩEôIâØsá⁄÷Y‡çÎ7'@√&«É®óg>˛ÖU´åt%@[>NÏ™m)}ç«>afmÁ‰®.i„ßQëÇ$X<, >‹X/ñÜJ.€•Òx°dh?”GuÏß˛Í∂5´Êçë©j÷á‹f\Ô¨[¯áæµıŒyÏãA∆Â‰L≤,Úöámåb#Xò:(:~ ø∞2ù"±ô∂BåUﬁs©ˆzD}B<4ﬂ„y-?”âà≥πÈÿMn™]%ÇJÀ·ïƒÃœ√ i∑-ıX*]Y˙Ï¡‰i¢Lûà≠G—nJY}è˙¢»g$r˙¶,ç¢“G¨ﬂ0R¡◊uöyo≤Ñ#’—∑ËB¬[XVy<}“˙˛˘≥ºõ!˚4` «á83q_‹$1ÒÏcüq_‚%µÙ—i≤±_ÕEÀÃóﬂﬁfˇ+}d∞«ﬁ1ü¸oÿÒIlÇ!ì˚ùüñ˛Q$≈°+lÖcq |ÉÉ¡ïÂæ_å*"ï7•ªØØ‚Â%>…ß˘=ûÒw‘5u
+¥^˚äÔƒˇEWâÓÍFÅ-m=>¨§Î-4KŸY8—»;›hT¬Tj¶„´í%À˚CE#w/ŒµÔÚ\@^f@®UÎ·πÔiWä—áPêøèm±êñUíI‚”)ÿpˆ:ô‘G‘œA.<zâµ¨c Jø`z◊Îâ›ôaIÉaÚy…X˙∞8qõœÚ¸ˇ.'2∆zg`•1Xä¨ëÇF1`Üx.lu|ù¶Câdå∆ ‚;€4xﬂ†EÍæRóôq%"∑?h‘DQ‰˝âm¿…Æ±ºs=Å°Ëå{.uQdœ•Á	“1ÉÑ^£*≤Â∆!Çê4:π`„~SLz/ﬂ»N&ŒrqxmåKˇß`Úc"≥á¡\‰31;bK”:˛A?%CÕ£$Êœ
+Rï√!–Œ‡„™¬ç]d ËNŒzÕ-¸]æ∏—≥§8Ø‘%£√∏√€=ßÒt≠H<Ä_r;≥tÜ°—)»É7~6ﬂìG*üàÒ’y>◊ú€]T%Ä«g‘ôú˛mùı‚°dhÂBWÏeÔIÜıBzë˘Ñ`aÔªM$»´Å#®èPv°Ó"`—jıo'û=
+:â¸\´-˜=+pqË4ÚõﬁBûÎm4X¶{F‘›|;íØÛMÒ5Ñ}˝ÚÔîÑ€2m\ƒœ∞ü⁄≥ÿ∏rº¨w∂ø◊·O∫~'ôI¬(—VºÏº!„3˚cl¬¯Àß(Ê≥n~∆x¶áU¶ŒãB”≥Á ó‚—g^ÇÂ.µÏ±Ø5ù˜Kåpπ8f>˛Qb-<˝ÛˇSË›1^÷‚∏;„2‚»wWÙNK¬Éã∏Æ5
+÷0I(÷Ìù¿Tà5ˆö†ò†ººˇ◊˘OˇÈ˜œC&T'¨¨ù&„¶ŒÓﬂ@=n\ª„ıÂj.©≈ZÚtÿë˛q≠Üs?¨OÒ¢k∂åbg¸˙ˆlﬂùŸ∆FΩ§≤„¶˚äÓ˜ûLıõ‘Ãû7l€e±6vm†y{ú⁄”jH‡ˆü≥úµ>öËcFêõÄ˝¢7ò)$÷H.fL∫Çªl÷Gg"/∆óH]Z¿iÅV{Í Ö†!W/x'˝˙ﬁ˜]$ <o‹‰3]É∆,Ç`ùÀËÚrΩÑM!†]Û=?∫X‚Ù1÷˛CÅ˘”Ê¶Ò≤¥KÅ˝?üﬂ'É#?<nÜò´vy?#˚1ùi•å8OÎ√åY/ëº*@€/ou˝¸y)Ì+˜ƒ∂”N5OGŒ3vù‰YJ_+´Äõk!ÏaÓƒçÍ£}’À|e+”rOú—Â¯ÅHAåó» ïºdUr ú¯–[≥˚|ép3"7éö~l£”y|v#≠FUÕ˝•¸'˙¨ã®]≥içÒXZÉ+3ß·êÃÑﬁd#«x†+∏°ªÇ∏√h•TD!x)DYå[P'ƒ˚j˘˛È©@ßﬂ˚Ã≠)4ÌV-Vb{«Y}0n≠.≥Oíâv÷·¡öº]∏"™£Ì€’ÔóÓí{…Kd√∂§)ò\7#“ﬁ®Ëh»˙ÙV,8åY6ci0∫—˛~Yíç=∆í∏@]
+„áëæÈˆyuÒÙ¡ó]∫sÌ¥uUZÆ˚g…œjJ—‚ıL’gTCQØÿ…⁄˝¶|⁄Ôè~9Ì∫ÇÕv‚ˆàâÁ∑˜§(H˜”1¬'P›vÒw2<∂·¯ÕF
+¢ƒ†∑ÙË¨Vgπö¶˝ÔÔ©⁄Õ¬‘◊Õ8 õ™@$oB√~ÄL≥Lv]T(É¶Kg}@˙0æo<s˘c›;pÔµ≤€a;∆∏0Ω8“)ƒàê≥q8Ã	¯≈‘ñ$Ú®0˚ÚÂ>∏ÎY$.™rΩW!3Ò√(‡yó†úÑ®*CVîØéÅJÂµæù´M˘0Ïµ &ª‹puˆèˆïÚT«ŸÑR0O
+,?À˛ì(!os—®˚∏v@⁄ÛÈîíá…π6LXû∞HHb£'≈„H8ìÍîFr„áíQ<¥≥˜ù’
+∞[WYëüC~√ﬁ‡»‘·hV„0Œ¡ßdÏ5ÌûAÆ⁄ßÔÁŒöQ’“=«º˘D∞‡FxÇvèX_Ÿ0ÌÌß[éòµDø\â∆·‚3
+ØÄÑ}¸º‡‚“¬◊\â:∏%(îgÕvz∫5	RTvºOéc4‚{ññ7yŸb@¯≠n‡HÉ-ôeñ§F3çÛ5Èe”%)ÌQ≠∫”≠™ˆ	ˇj®ÏÄPjkÀwê˘Î< ^ÈïÄâ∆˙ˆØï§è=Îü{≥ÕoTÄ˝Hñ2ªEÙ&?…ºkS„*»≤°fbUî)Á.ß4¿kâ÷ÕY¸ê¢≥%»òçYô>ÃBPpÓÙ:»YüΩﬂˆ—ÀOG[ ˚–ÿef›ºà[;„öAN€,Ò°àï⁄‡;“N»ÿ,÷ÎªŒÃ¯ ‹oπ7Z0+Y‹Bì¢ ÒpåcÕπ±FÀ!ÎõÎ–ÏúŸ®ùƒú=€€síkÈLy1dÆÅ{©é:[\VKGÏ}åÿVÔÖQÅå(/%«)n€òEs∫ë°_$>¿Ï˜ŒWπo§@Hü·'ñ≠¢i·õñ¯ .›)H√%K;˝≥:∏jó«Êc∫¬Í¡Uí¡Œ\Íâ)ŒMKvÀQ¶¯®w‰°£tP∏©ËÇëaÀwÁ/gqù£…=€ªÙW”Qbﬂ90ﬁËÏwHbÔ94ó^t¶±.∞Gëj⁄Eº´8¶∞‹t»∑´BÁÑŸ{°ÒwãµäOf¯ﬂë…ã		c47y1µSà˛\ÃaÈHîï˘3NﬁÖÊiV}ã}G?Ü§∑7‹_Ä3°®ÀŒßQgiøyo6¥µIΩóãçÇó7îÄÍõ≤è§9WGJ¯∏…Ftp¸XÅú(∆ámŸ?ÈeÚÄ1˚rre»G¶›î#s@√th◊ˆøDq9(‰åõ? ?L˘|≠ÓE≠Ì∏Ó»•ª‹gÌ)í“˜~çs}rî2C≠~uﬁ“ºÿs[˛ˆ0ﬁéÈ“ˆe√ﬂ¿,u Gò6YSX[˙ª§_umˇ‰ﬂπ®Ω∑ãXªr^ıû>˛√‚#hÆ ñΩ≤-M—äÙ`¢Á#==z˛8˝˜Wõ®(}≤br…SƒòWwi∆j≥sÈi)ßGõ:ÚrB2„&ΩÊÎï®ıìö|¥¿±ºéY)V2ö∞Iˆ∆√*π¸ìMySæmÑ∑‚ñ·M˘Tã¡TuöCuA6˜à[zuµG¶®b÷s”=ü˙{◊⁄˛®Î8∆X€]”F‹¬Ös⁄ΩÛÄë)Ï©æ≈S1Ä7#áAÛE€wv≥v‹⁄!ØäV	 ¸ß	ùT?nèÜ;øÔŸe"a¢G1÷{
+“Õø≤{æÑàXKæIÖÂ⁄W√ÒD”Æë·˜Î>1…s¶ÆÓ=∂àﬂÛ.€òãù/Ó’g“$
+Ù¬∏[ÌæZ•/F‡apπ+%m"VÁ†Ök@ãÇπÇ≠ùT‚Yâ*Úü¬én	<X ˆ‹≠Y∫≈WlëóZã_,?ÖÖYùπF™¬ß,◊[JJ–≤C&´,∑øx}Á+»≠nÅˇo’ô©˙™—ö≤¿’KiJå\ d«Áf‹Œ¶â´)”≈+ãˆØ0Pøë|Çœ»åµì%i£4ë=Â„†y
+ìï˙1+E’#∂q/˛˛â¢îÁÌ|EúApÁ1ÿ?∂ˇ∫Rh¶ù…áHô˚ﬂsCX9—ê-⁄. 0#©–©HõUrîÁÒΩ~››6W¡<*?@aÖAøU˜#=íO √∫ÓÍÄKÿÆ>€œˆZW≤éó@„9q¿AGl£>tÅB2
+á3*˘‚î◊:q®®=:œq◊y±9Ö«0©	7ó.©≠6èE'òßW*<tE,6‰T?Få>∑õ›4`∂ÙÑ≠ÖÃ˚OÙOH¨*ÒÚhµQÇZ]œJYË_ØA®.ã1ππkﬁW O≈2˘ãöQÈ&IÆ=çV¸˝;ÒTi√π≤µãóñõ£ñp)I2†>≠›yœb“ØÇ◊14N±k%3 VÃÖ}‡ﬂ˜¶©R‹K:÷{√.¬K)¬Æ|x/á©	x‘ãƒS}ˆ2ΩyQåM∑0!7!äë)/dYá¥@Éõ˝	*Ä‡;àÉYIôºH[[∆)' ?#?J¯øVî∞d4gÿoo‚S]•›C«îÈ…0NÄyT∆r|¨úûcD‘f¥@û]F,‹Jü"#‘¬„Åè@⁄âLqˇ8c^vûpXµ7õC`ºOo∆:Ö°lEäÁ‚o„Êß<NGáÂ¨óπÖµ≤π67Í«¸ÿF€πBJ‰Ñ¢ê¯ÿ.pês\¥oT^Da1oÿ,
+eÁ<,ÄÃ˘ök¬:w¨à¿∫ˇ|‡¯T¥ø_åï6ƒ4ãç«I˜ˇ∆õ?“∫ùµòó°;£ÌüdzF7?ª≈F«@ÏOSß˛i‹’xÌX‘ãﬂeQä‡Ω8”èŒÇÏ‰?†¨™N`M„_/9oÿŒW'Cp>ß†ÆπıAQµå0áQmAÓ•o∑ŸL≤ºƒìmßû∆®ìÒt^QD∞mTª/ËË˚òG&p·⁄|ﬂ%–¨nP¡îË§Îsüo´ïPñ∞£Æe#[Ìö”9O\Æsæ†∏î∞lﬁn∫4í¨Û`"òM∞=∞ë^È@ËÆÀ'ÆV≥Œ‚oaˆØpázü≤ åñ‡Ã¯Ê¡¨˜•FøÚMÀHMÓ‚¢zj5ê—´á~:ß∫Á:Âàdoe,]sTå/‘;Â@aÉ^jdû#g1cmÕÊQFÀTîäíaÑMÒ%H(èé.¥y6S’ëHE7z"XQËHÊ_3˝ÿ˘¥=˙™¢ìuI\ât]I≠Iì…G:°(õJ∑¢I÷∏Æ!c~⁄ksm'⁄s¶qP≥¿_s°ü6]C∏œ%◊¥>Lñ>{Nâ≈[∑óï,ø1tªﬂ’úG[¡€√ˆ
+v6πë”¢é‚3⁄Êì©dUi¿!‡‚¨7ˇ8qçÀÌ÷˜7ÎëÇJ`(·3bº÷_h)%Å?íØ±™ÙäˆÙïùÄDÂTˆƒázJÚQÏœ({®Ê®Fˆæækí9`	"çÙÿvòé»ÜFj‚RûFW>jq+¯ëa¿ˇ˝˝.›ñ‡EwBlH3≈YMº$´B‹^¬ù5∏îhœ99x•O˛⁄‡˜ôæ¡∫"i15ë)2 z¥®Ì“©_Ë$X@§<YÏ≤†™±¯ëñ#?DÆÀ`Y·èÂës÷‹dÙ„á˛j4˛˙È≥œÜë∏t!RühÁK:v√‹ò§é”âAA&Å¸¬(í˙.®1(Ò„∆wB[&"<÷#)Á	dc˘´òÉ{â}F/Ó¯Ω”ÃXƒª•Óª˙€ˇJ>Rm˚ Ï‚2ö~¯7c·ï‡•¬¯r∫#ìó10”I`⁄kj(≥ö˚¨Ï_≥ñ√„É+7âNQ-h¯Zìøá®.í˚ê˝oóÈäêh\LÅÁ`?WëÂ•πeõ†§Xn#Ú@â∑≠ïßO
+õ >4Lú”n™¿óﬁ‘¨D·πªAêÔÉ·WÎjßZ›ÀÒv¸¡»Ê#-ﬂ£1˚´ªõ\Ÿ.æ†æOLÓb¬\ÜE27»jΩ~‹LÔ—3⁄û˜ﬂm…¬~-˝;%o† #˚…†jXù´ˇ§C˝^±ì§&çD@‚ÿø#˝_§]“µ¶‚Z≈µe£Æ…˜…˙≈ú•Il≤¸ﬂsIyO0ŸÇ[˝5êı´.ä1ur—)gÚ‘´eZ∞òü9®‚µ¢cˆ]fCYó 	·πL¨XO˛˙`ﬁÖ√≤fr∞_§»‡\'Í):£ôd˙ÒòÿÂ*
+"d,_ó‹‚+Ì&∆[Axô CL\˛—ΩíΩﬁ≈&õ◊Çeß;Ä$ú#ç† >_º;Â§gICO3ÖæiçEc√wFóÕhwW<X'÷rØ‘ÑÚ≠V´z¶Yßœ2ÖÊÊö´tíb˘cì[“‰b«ΩCˇHvøë%Õö§∫¿Ì˘:']}h§[hı…sƒ˝)¿(Âv‚°Çÿoo†≥ÚòÃœïzËuR≠˝˜'@C˜*˘Ô’Nÿµºw…ƒR”aÊ¢ÈÇçYj†\Ø*ÅtÏ5 ‡_ûàtXzSâ¡ës$∂Ã‡÷±¶¢Peö?Æ†SB>ÍFWÃŸ
+≈gØ|Hﬁ˘3∞ΩD¬uyç_9Âù˝ÿL?„ëÇÒ∞aîpÖH»Ñ5î°É€GzC#+‰XC…π®…=b¶ﬂaçé«“Œh•lRM˛¶Eº2Õ∑] ‚Ûo[ÍX`ÀÚò._øÏit>pv®F∆Àlè©_`ÜÇD/¥+r∑r’.úS eY–|Ân}ÿ˙Å*îQ{	ÂŒÓå√µ»P› Æ‹√Y—0yjà -uçãlJw9UíÕ/9øPl–ó lôàÇC5≈˚¶ÃìÔd(€•sôC~§S«≠ˆ‰p£Ïf Ü—I~Ø†∫™®s†5Ø9Ø!Ô∞ ä∑Oâ]tó#¯=”¯çX@Ä‡´†ìSoåÚ¯2„¿”éˆÍh€J<ÊPyd3eæ» n“¡}ÑR”Í0Zç@Œî^Déèbü6äÖ-›‹÷Ì-Í°I}ã–èÿ ñp°O≥-
+FsºP_‰ÒkÀ“vR8}’QZ5Ï„œ∫Æ∆Õü™°]’^dÑà-g∑^Ç……Ï∞¸Â›∑u2V0≥€ñÊ £L”gãÛ¿?F{:6 ñ¨ã{Å—4u«4+s∏ª∂ﬁΩ‘Úˇæ?áÖYfœ:Á¡+∞{e‚Ç´‹Eé|æ¿[äı)åääõÆÓ∞ƒuv
+÷•¢»≠õ‡2ìíª"Ì9X˘üô:Ø€^êjw>d/¿ˇÄIV9†§›X«öÀﬁÁ¡'Ûáì%;â\÷ÂIM!∞±-·P±•kf”ñM
+GÂ∑‘$ü’Ò£à>Ω´Í%/æ"5õ∑Üt wR„˘ÙE¥∑Ÿ	√†ègyX%c|ç¢ô}«ªM2Í6WéëRËec¢Ó{úª-&‡Ì}7èiÊÍ¶ßµdAéÑl£_øÏ,> ÑÒùà301Éì¸]…u‚"ûÑ
+æ√Lã∂wO±Êßó(÷Ü5Fgêå {˝MEÕ::∆.!À™µXJ†toëGÌ,*äﬂº-Wkìy‚‹‰ÆñEÍS·ŒŸrÙ:£+2c,à/ªñ"Ä'NFh ÈßêﬂQï¶M}~–-}jÔ:l¯UŸıNù¬˘ÚE3=˜ËÍZπÁ·Ôëæ!∆C∂Ó∑°l∆}¬Õ”≥óûÇ,	EÕæ˛¬äıJ»ƒòéSsü! ˇqm∆V
+¿Û‘âLíEÒo“ W!4‚Ì≥tãk!¸üZ∏¥Ä%ø∏2JÑl‘vÀOQÈÅ.õív8Ú-Ü h z])pó™.päíRï≠SöF√∂5aêX’ÒSı†fe6fø•¬√mÔv¨ıPôZ‹zfXçO£Mq∏((∫Hî∫õ$GQ	VGX›¶â´!Fxß$~ﬂ›Á#;€‰∑∂ﬂ+[‡ºÎ^Ç`˝+hÕd®•éÖõAﬁE+0!»1çur˘É\v&M˙≤ø·‚kîXÑµ9Üc∞¿=’¨ﬁ0TDrˆ¯˝XjÉEœfƒx≈yÔ≤Ó	“¿/§Sqà[Qˆ•=÷;Z¢î¶OF1‘l.,)É!U§§¯}Jód¸›ˆ{H∆íxJ/ c!z¥y@Ìù9b£-a*ﬂÔ‰m&[GŒwO
+cs⁄/5¯ÎÅ=Lp≥Gù≠¿üIáaÉ^9æâ¯úË‘≥ŸoS≥≥2ÅÔ3SÃ#aµÉ-¿Ëå˜a;çKÃu¸2jˆ{¿wîÁÄFÉ&\){S˙:¸4∂Iº◊B∑u€„âM3RµÇpæ%ï{°òñ8ﬂÜœƒ|”@e`ó^h/ﬂ«É«wœëØ˜ÈNx√lì~V0^tD :ıµ√—‡çzı¡§ÑúE°∏ºáRŒîÈvK«Ç›Á2∏˝C‹cÇ	oæ>Ó%/Bãz“
+Éø8Ñ¥Dd‘ﬂ	SÓÿj¬q|ÃÖÚQ<èÅ8„j§çY0Z{ìêzñ_ ¿Q{&˛ûVÒ“zæò˛¸“.;6°¥ˆ
+jæÍ5è-ô‰bjπ,∞7u‰EB∫®Ì
+∑óRêj;ÖÃßêr>‰?§sul¡Vr˛r·G.3]»aÌÎ◊Ãåå”∑»pã@È»|‘U ~ùPK¶L"§R,…áIñ∆Kî®5ïÒV.=o,i»Ã∑éÒﬂwô%v—ê¶^ç'¨ü‚‚Ÿé@ø=∏UèÌlôÖó‡¢Ÿˆ>ìÄ ›Hg6˚‚ˇtódÔ∑≥á±ñ–∆ÒW>‹›©"Œöπhµ¥ÇXÈ≠Ùæc—Ñ·íº_¡˜¥5&ª	Å7<•˝;Ãw¸ÙògàÚÜkÎ<óp≠|îsŒh‡ë´¯3ÀÅY:ÁﬁÒC_≤,‘^®°™õÄmø≈£}…Ê$≠9º$˛àö’∞DGË∂Z•n]◊-Ì[_˙"„njœç V§0‹aÎñâ9π•2»ê@˘âSÆ?í?ç˜£=LUÎÏË˜≤´ñ¬*o:•¬pR/««›k¥Ó¶ËƒÌIÀ–µÖ}ı-îO∫ŒPøˇ},˜˝[Txea ä¯#¨`LÇ˘MoXÍt{oGîµaMµ∫+’´%<æ´p∫N,ô+T‚c}∏ªL_™u°˚.Ñ/ﬁè÷W{˚>|∞S£L∞ôbb†¬*Å7ò∞!e0T"∫Å4ˇΩú´¿‡ÖnÕƒB˘!ÊøÍgæ ÿØ∞óÈŸW=‰ä—9	»$≤¸T¢‘Øº“>¸w»h%^ ›πûÇiÄMq≠¯êzrØ(‹å∆Ï»q5ÊÆ‰;ÑÀœ‡,_ªÎM€Æ∫ﬁ¡˛¬Z ≠Ûö≈k}∫¸bÑ3˚ŒYr[Å'®‰—Õ5d˘è	toYÏR=˛‘K%|˛‘å^‚Qf†˚£æyä}`üãâ—\‘BF‡(sé∆M˛≈P	VA√/˚œˆ+ªb‚tvD†ŒEvùÉgÆÉÖ%zÔRòÂÜaHÖ—Ï>–àZÏÎ®∆1F—í”àÀf¡éûf⁄ÓT∞UÀH'¿åvÏˇF{v>≥r+é˙Ó^j M“\@UJ‚Lb3H÷<ÿsäíÍÍ1∑°ÊG]`å€öΩ$ºæÕr„[0t<™ä('$»›•Tèå‹v∞yﬂöë^A{¿€R¿‹∆˝~ﬁıc˘CıÁôNÁ‰∞’7@r 1E≈ˆ…(]©ÿå0Ñ{÷£/HL◊ËëÜôWïÚYÄMúPº#ñRˇdû”ÕÎåUnﬂ˚qòÜ—\\)∑_ëå[ c^u¬{4à~Ñ⁄Ï◊‡qf«µÜsÆŒ„œdœ¨»Ë∏<≈-WÔÊM’∫À¸.∏QE>´(e÷>+.{âŸ ÷Ω®kÉ94É˙}E>É±ùñ«m4:rŸÇÍ»ã∂˛!EêÁH	ı´Œ%ÎπmAF<Y˚Ô–´/¥≤µÒ—=Ù∆ÿ±ï0
+˝óíKME◊åC	œG¸4*zgËƒ.TOFö$ˇn≤ƒı®ÅÈTœí•„X∏ú⁄ˇk`Ö˚á%`£∑ê:èb´+5`ÆGG,µ!ÓΩMÉÛø∂∆¡($g\R£äN›p/Oxä∆Ò[G
+=˘„ò@m∂ÿqWˆ^„AM^BñR¢éL€“üã99'	ﬁ\e•ôÚM¸¡Gƒ6ﬁwkò+Àop
+(FO.ºGtó•Œ√˚˘qá@ñÿ£L˚ßÔ‡fPÕBíSî˚FŒΩs±¥Äj◊®Çf‡@æ∫ŸpTÏA]†0•.|'¯ é¶»q:Ïfmª∆2ÏÍ√ÕQfÒ«]ßÊ<~,z€ƒœ±vO¯ïÕZMS®q˛Tv·àÛûË?∫ û!u4Ì6Í´J¸38ÂÊ”$%»åRñ¬N˜t… !«∆ÂÕ&Ã»éó≥e©çìF¬Ø“ı}π·imìfi`‡/XÒ≥·µö.Í¿RJí!è ,¢Ω√ÙÅ◊0æaì\ƒ4<£ˆõ£/}–•Ÿ˘äÆ∞í3e˜Ä,¥5∫À£x%ﬂï'å‡‹Ö™j‹”‘¬TqÔ†˘˛Ô˘ıÊöF>·hP9d|É{ .rÏ[¥ÄËl†á!ÈØ‰¢î¬µÎºVëÉw“ß ≈ ‘õ-;∞º≤´yççÅ=ıÃ∑d¿yw+¥≠ß„Kë<Û»ŸÕàmu∂Ó¸))2·áIÅbﬂ¯TA~gF™AÿÜ#"Êä∫…çÛï,⁄éÙrΩ@âƒÖ¯ˆ´fYﬁ8‘ÿ©Ωø∏·Kmû±¢‡t·ıâﬂ VÇ2Ró≠&Ãk0j¯¯ıeFú5Gû„˜Na+H?ëƒg¢G&#≤ÒBà@êåœ8 ‹—ƒ~÷ã±‡ë…–dQ√HO∏ˇ®m(Ï{_EÂ*Ë≥Ì|ùöv	‚éÿ—ØÁÀ≠Ö¬Î9Ú¥}r·ﬁ[”eàøm`ıwiOâãØ>!ﬁ◊ı37éØ≠&Ê%{ò∫Ò[OéKãoÒ›4“SË„î«Í?%¨p‚∫iÛ[gTùµ`KØL˘“›©ˆ¢ˆ
+ÆÙÆ{Ußx≤Âª4€'ÎÆˇdÊ*%Ù˚ù˚‰#ª°Èˇ{©ßÍˆ⁄R¬ÛY“˚Ω'OF¡0}AOé≥ÏºZ≠5ΩX6g™"Ü≤ù≠ic· j¬√	KL>s6£á≤(⁄‘™Côƒ# B‰3«”7É«˜uú"ç÷∑µ!ÜPoJ±πbë»=Ë8OFçøì™%0vx4ÒY∞s1Ìçdªﬁ˚“&Ï"≥‡ŒU évc*ÖÿZ3˙e:
+Ç…Ωy'#Ω…⁄L&$_c&Á ‘Ó.äÚŸ]¸Ÿ≈b‹!¡R|∂ÅJTmDûlkxTË6¸HÁ%p˘“ƒw»Ω”:v¶®zt§˙≈Xµt@ÁÏ
+[√Œ≠ã–3cÜÉ¢}ø8qjOékê7∞ú0‹\|&)<`≥˝ÊÅèËü;¬éﬁ’ŸyÆ°’{”≠Ë+”¶u‚™®÷ÔiúF‹3SYæJŸVa»S'Ëôã=¿„àˆn•g§€ˆπ9Â÷ß>XÆ¥Fèn¯≠Åm/-◊ﬂµÙ≥-
+?%∞Çëˇ}”È˜Q†çÖ‡èœ1ôﬂWÇ2›FÁÌ,ÓÈ)ƒT gô∏ˇ`Î∏•Øö b]q≤Dπ÷åïç•@R˚Fÿk¸Ë(Ã/ˆÀ,ç;HŒöBéΩ≠CΩï”õÒes8≥$VJkˇ ŸÂ¬⁄˚GˇêÆVÖu)öí?øÍ”ä”ÍFı÷mFT∂ˇ('¥#î"¿6hnd?†"òÙ⁄kv±0…DO$òkO›u˘DN L´oe|&˙5‘ËÛC4Æ†D˘’í≈b
+<æ\S≠(Ùàlª)+¨Ï-Í}Ë<ˇ˝ôﬁ=d˜ioÊ©Ñ‰£zÀ.ä-¿ß^•ÿEŸÄˇ rœènN€»òÛ~B‚+P'˙h·‹å´úÏøZ◊yÆ£"“J	QﬂZ"ûµœ≥Ç÷©1˝2^µ	ñïo1õáô∫{o™E2TÙO~·˜∂?ˇI«•GÿwÁ¡≥Ó˛JÌ[ﬂñMÕ!ﬂ8üÂÄ&g:sÉçt:J∫Ô†c©ø;ÕÌÊÈãç6…Á7ÑΩg+V´ïí7Ùf}(FÑÀ‰!…ˇ™∏›	c|≠Ïä∫/uÅ2¡ùt¯òg'ëÄöh|ÆÀ\a BÕZ˛Z°zöÂ´JO¬≠∏)I¬J8≤´óàˆåL·∞n	úˆÑÄøä©.⁄ãHÿL;_éåkç«‰Ød√≤EªLíUxPOtRÖ¨Kv(ÔNt]Îseá!˘ôõ&e‚î$Jz·é÷±c>¶Êíªi∫S¡}ﬂﬁ¢»-ıµIπ∂<y]uï)x]`•§~]§ÙÚ”˚D∏ìpÅZCYFm‰´q÷>∂ÿ2ÿ†ÙZU!œ2ƒÒ‚û˙üR`YÊ∂ L°æ–¨Z¡£D‚1ŒC*úb_|⁄¿¯-(©Î[XpZ&∏èêıUm≥ï˘Á©Lx¡µ;@JG+HZN@«ÑÒnPMïÒb´[”¢y[}ftúïìwifnYSM•qT:æÂ<”±Õ#6˜-àÊpä—çxx(A!€‡¥ˇÆlŒFÎõ¶‚£‘„P#€“⁄ZîmÓ-¯$áÁ{,§˝*(Öë¢∂@∞‰ÛÅ“¬T°êºD◊7)màd´7F¥?¨JD<å…⁄˜öãpÔ8Y˛[J(adKu ¡r¶^6‹ﬁC"“#b•«g«B.xøˇXŸÚÆØÓayıìsçﬂ3àW‹ Ÿ’„°}}\[ ïoc@Ÿ˚C[|wñ~ô;JŒOƒ"Âˇ‘˜ú9Nˆ◊&
+9ö%≤}ìﬂ®ìéJq>)Wè^∫Y*5Hè˙@IN¨ù∑'?˝!ÔÇAjÅ«ÇÃE¬â≤k?á cVŒ«Ã¡*l)o@4Ök¿'˙˚≤Ä>∑rZ’ÿX…Ÿ€»•"ßŒﬁü˘í6)Â¡92À∫A;éûhíÑ∫AQC OÜˆ/∑€Qd”tÎ±XŒ®Â —õœ‰k>îJö:≠Ö
+r√ﬁÏ°lOD)¨Ÿ» @$æR&œå¨÷ÌèìPü G‰˘ ≥È+w¿ƒ;‡–àA%:2˙U∆’êø÷¥ˇ–Ä~IÓ Q íË/ ÆZEπTLœü†ÜkáFÄ™A;Î˛Ñ⁄bœÑV
+›D«tF
+«…r Í!>àå†ák‹R¿M∏=√<ë 8&í≤ZÓƒ¸î„'A)†O æƒ}◊F\ΩE¿Œ≤s¯+ÙÎqA&o—Ö¿”&≈!ˇ+a˚}l#æ,”›ñ jI∞¢E“9Â*¶Z ¬7Ük=gÂw!í∏†iÇ
+xﬂìrè™xG/ﬁkê˚¯Ëh·pŸ‹ÈuÜ„Ø+¬√ß˝˜À~ï3âiª@y8È,
+’uszB?ß∆çˇ6<!aQí£RòúLW?;XË5RXA[>P[\S}Ü$:nIô”‘AóÚÃõ˘9áDèn]π=]s'˚åe°ôÜY–/Ëïó‹«[]’¯◊À`ﬂ¯‚P°9Ë{#Äå˝Œ&iÎöó!KÈÃæö€C¨ÆÁ^´ÂÁVÏkD˚˙ÑﬂélNÜB‚⁄£ºEJ‰·«1ÏÔj√ìƒµÁ≥ë
+Ê8QC4=≤hπÿ£èøÍÆêú»ú˘#O'¬`Ùµ∫yΩu÷zπ"Nä˙ ø$„yÖkÕ◊1◊‡Åˇ.òó◊€âÄyUÇá7Ú,a7*º1¯“√µÃZ4∂∫ÆŸè¶i9;Oj
+˙5ı|_P°∫‚‚ƒ%¨`aT)YÙV__~Z;±.§˛∏ ;SÇ.ßN∞Å≈ŸÑ±6ïÄÏ«o/»û¡öÔA≥{≈cnøh"j!¬Ô^ÕÔ¥b∆Fƒ%‰t¶k§°∆´öI•ÊpccvºÏæÉe†∏aêFç#ñæJq,ë”ï2´0VìäˇL~ù.LìmÙØˆh,nçz‰ú>¯cËìÛ2|~1ñˆ`J ∂”ÇR7òRõ¿íGCΩ¥©$Úå_·/ùwœØBÀ–&ô≥ÏÒ¨ˆÅ˜dnÃë¿_»œr¬ñ∞•,ïØjã˘reXÏ%MAdªõTS	d¨ú7≠yÈ∑Ñ™á„†q€i√TJ≠±‘⁄m™+’O≈*Yy1˙©SîùÔÂ5c‡¡î"|ÒcE"#©ÄF F)'PÑ«G∫%ÎÛÄ¡≠£2Ú≠u¿nDn%˚ah_ê≈t¯RuH÷£‘÷?∏Ä+97F≥”)ÿBR›JÊ’p†\&»Á`í»2pxq_‰]6…N¸÷|QQÖ[vçTh·Á`≠ißﬁw¿3é≈j„ª»9[¡¿KÿàEûæÊ8ºaú¯Ã´Áú˚òhD_˙ú†ˇî®cîßò¥˙Ló-˙™Òãô—Â\N‰¨Y~Iö@ªﬁç‹ÒjÓI%?€«
+vÚ•Sz/”≈-aq8MÙz)¨¿òÜHSë Sz4ü‡[¢àﬁG1◊
+æÑ∫(ºPDƒßµœØX‘ïf±›2ÄÓÈÎ⁄Ç¿ß¿+ŒÁ HQ^	òÃçUì∆U7GQàÚÖâ∞V™Rhò Ö:v‘tix[ÕØπ{V±7ß<nÈª’G]/3†ŒüÎ0}ÿƒdÈæ≠¯HˆÄÊ61ë°— æk„*Wcëì È(çÜΩ∂z=ÂÒ ‰ø+Íøß≠nB2ˆDÀo	á:ïb^B5Ú◊m‰z≤X˙™Ÿ]E8&1∂S¶ˆì“3ÌµçkÍPsdÎƒ|Á‚/Ú¨Ü§ØåZ”’Orüäüd¬˝1'S∂¶{ÛOb‘g©çTÒd éÏã≤÷yiâèÑØJÛñ¢˙®87`§˙w∂‰U™}ó€x›¡L]i≈$sâÄf…•·X<`ß`-”Z°Æ¶“Wn®?˚¥ºw®
+é#Å˙#<¿ôÿX@]Pß.5M%‚j‹ŸP&äªpë≤È;AKEdSÓÊ–è˚À”€‚æÏ«≈Ôb†{ÃÄ ÜõõX`+sß’ºM1UY˛‹Ë3i⁄r¢a™…æ-‘ÓñiûÅëM’&À^ã˜ Û"∂˙ƒÿ2%ËZ+ÒÈkÕﬂMGÛàJìáûÅØJ∑˚± sê(ﬁxô5Ë—B±∂«ŒûzFL0K`gˆ†çßTZ57sü‚zê≈Eò4·∆Ø–ú™˜ü∆OàÊhL†çÃbˆ∂√7èi¥I‡nÕÿ…Ü≠‰¶3”jÌJ¶ZŒÿ·0cçijÉÉ£b>”∑‡IÓÈ<Kü%u`∏®ï°'î—|™88åÑ ú9TÿàÖêæ5~üW/® <<l“≠p»∞
+Ó∞›ú‰/˜é‹^f`èDDK7’\^Ñç§)‡¡ä‡ƒæ∏Á:{D+ûÒ£-Ù_¢›Ω‹}ŒÁ>†Ù>kÀÂΩA?l)‡;æGSI´Æˇd*D!dSﬁ˚ÄX”nŸt˚pyX· K+u@…9ïÿuÔ5ΩeE
+» ÅuræÚ–∏‰|X!«Ÿ≈Ä∏ñ$8ø˙Ï‡%kQzÜQ&÷!f(yEYÆ“˛YŒ3Äˆ`êk˘—ÿ'ÜıöósÎ“/ÒˆÑƒ=›3' –Ë^Ú‰´ﬂ˚˝,ò°á§≈ƒ %ï7é¡IU–w©ÁZ;T(yΩª( ´)√ß5‰Qò∂"^M ^ƒál!!q/9Ï¯‚Ù+∂d9ËÙ≠∫Í2à* D˜>9/DXSôoQ®üí§“˚n§ûÁ˙íÆ∂o*≤#⁄€iP^dÙ®áfÃ‘ŒR¸äXe“P˛Êó(c˝Òw˘LÙSÏZ‰Å„ ê¢$⁄ lHï∆[|™¿Œ˘‚Û∏RY/Ì’s¥"ù≠π…Ÿ™˜˝%&£—häÌ’Œ¬ˆSYŸπpG∑@` ^ÓéWÎﬂ°Ìäµ≠K2©ù f“À,ÖîæHŒ „ØLÀ4¢h˝q÷˝YèÅS8Ë"∫ œ«üphcﬂ$Tö+ÙF4jÑ9˛^ddZæÚôU-ç
+ªƒ€;V¯®∞YˆK$≤Â≠’Lõ`ñÀkîGÔõm\ıÖ{qB¶ôGãπÙÛËÖ-8öãà C»‘'ùzáöFÙœ*ö3ŸzÛñx>ºO–y{3Q≠?ﬁ†Ò8ÇHΩÂøXK4#Ûúxîf†'gıPÍ±5É√wY‡t‡»¢L:âË9:Ù©õ˚ûµYk˘ÍmL©4`÷HÇ"ÂFwcø]Ì< 2€R¬Í)ΩEÀoèfú{àwŸ{¬Ä1ßÍè%lDA·ÔÓ™eì–'ÄÃ€(´Â#:jƒ±¡˛|âB3≠SdˇnGevúÉx±ÍöﬂVüV9…U≥«ëÔ§qå?É0∑\ÉËwÈÄØÆ	±LÈzµ’ßÜô< €i¥^A“Dñπ?Iz¿û–D32ESY∫?«`~ı∞l“£›ÁÔ’∫ÎœÀ‡X√Ì&?ÓtÙ0)î®∫ﬂñÅß…2Ò:ƒ:†/≠ «Éﬁ«ƒπ2ª√Ç“z˛ﬁs˚+;hÅ-üÃV@‡¯Õù––É[,7nı‰èËæÖÚºP>J˚Og≤µ•Î
+ÎbÅøBUIÎ¡≠x0@rWœGó]‚
+#÷Ó®tª∫≥S¸ΩÊ`N`¨ÊHë[J¥.~ûE´1§ÅßhË7©l^ˇMïÛæBoWçu˛É˛à’√Vî¥GÚñæÏÚúê¢POS‰C&∑…À&ÂœèzQdõ›-≥ºí´p?Ï©Ω’û2€õ8_ :vñ!úâ,ÅΩ√≈úí€-gÃ—Ôj†e ïb∞≈„Ù«+?Mb‡n°≈ˇÎ„π™≠ö ^2Ua≠Bˇa#lòB?„ ?9*˙fV˘¸4È7÷îe3Tº∞≤ÍÌ‡ïJNÓ±≤#ë¨<>ß»óˇRÏ√o„’Óë9£≠Ûı¥h
+Ω*LJLG#xd≤gøûög1ò>7Á‡,πjœ6X>5bw@ (];¨ÿ˘◊·,ty7&‰∂Zú	Á¿±Á}ïá!–"[ê>ÛFˇ√è3Cé[â~õ¡–¥Ú°ª]Ök§òBl•ñ¥5¨? ãëü L˙DUu”oB†Uén‡HÆ≠ê¸¸Ë…ã[é¨À K=IñT∞Úë⁄
+œ∏K≥≥˘g„≠ıÚ¯é©&)…‘Üêã2ZàUó[πj¬T•…vΩhkM<êE‘˚M⁄Æ´ÌµÌvΩA’æîÀ9J\pÁ‰†LûEˇt3á]Â“±Ô›ô>î◊imsaÎël*œ	ûa}:UÇ9àçlt+‡ó±8ö}Í€ÅŒ8»˜ô”¡Ê√Ø¢ÎÆE“íc\π©È»_⁄z\èV,ò;ıLÔzƒ¿'-gÛã[kw2€Bb∂˚‡7/˛¯∆⁄Úô©Q…“ÏûER>€úbO¢ë˘Ì1[ˇWOŒ±ÑÊ+zûCªløîR-Er_ ‹áQ„.¨Á0Mﬁ˜ªÀ•©OÜ2<lœ∂–ŒºNÏó\$A-Û˚º,7÷äxkí<KËsŸµ:ûz≥k7|È∂YG$áN˛:AÑëMiN^Öb)˙=ˆ?CY∑≤6⁄ ã∫f∑∂˜pßÜF6|¢ ≈ö«·∑ëThèõ≠˜‡sRHÅx£;ZPòÆÚaiëè€‚"§"≤t:z\∂‹Ω‰`≥1YT:‹£∑ïØZü ü¶U˚à.QﬁF}CzÅíâßˇFå4êhúëBÀΩÎ◊Õ√¯	÷‡]∞!”Í≈‰2rhTˇ?Ã›πJ≤S—ZÈf⁄	2‡h=\g(Â¸Ï’D<X)qVôä%ö∑ªk≠/‰ZcÏ˛âyäT∏^ÎX†åÍ·Rú´ﬂ3ÁÃ±r‹e.fX∞u4‡PKÓê˘Xô÷ˇ,ÒıÎ[´ÊY∆EΩ–ÜÒm/íÑ8s2ïˆ≠J˜+º„Â–Å	èílgÙVÄË¶ªÌ+˝÷+¨¸ROµ'1RI}„4K"»ïó∫[*Ì‡pXñ‘(ÆfagHæfæNI*ó˛yäª7Mπ1‰]uº•‰\«ckÙ"Ìä%…‰L™\ù∂ÙˇI$€Æ`–ëP∆«4iCrcCú©(]≠8O;7«√KÌ'N˙ÓËË6Ö"48˛â∂J⁄∆Po‘◊’.‘¶D›ÙˆdHª„H˜?n”N˙ƒ,‘¨§2ÿπ•D@uÕ::û°oñø®N¥#"?§îÓnUvD†é”áOñºè∑_Æ5>P[œÑÌíX~V.À¡>ªÂcù@Íó‚‰}ÁœW•!“,Çä-óGjæ*Pejò.‹Á´¢A
+
+ÿ0îm±ºrîÿ\ìDù6—WM}–çÒ/†8r!Ë Ê>—ùàÈxk≤@—$
+ô'jÎ‚ò$o≠8ÖëÜ†IñÎÿ]∆aÚ*ﬁæ°E/¶ﬂ´Ø¢Á$6<øæ∏â:ÍΩ/xõTπ"ØÔ∞ª:([·Ÿsı2Fé≠£˚R$6â,ÈL™‚îÃ~¥D0Ú±æKè	ì∞’ÇΩâ> ï¨Òÿâ˘‡’$÷F˘ñI
+∆Yl^ØzIzú]u	4ÆFNÁñ'ÛR˜L»÷îQ6´+1˘‡3*höyÂbøùÓÍÀ⁄AÅˆ–@´É°ﬂÛk#yn¯™Ω_Å∫mlU≈¥Ñ
+Ï={ÿøôÆ¬Ü+øleˆ<WB∑˘ö¥®˜_w4^a71WïÃ"ÀK¶à®¨Æ°¥.;ûN∆n~‡FŸ%H[›à j¥%_~ÑŸ™$ê1…[!Z-‘üL\úπ≥bÆ≠±<À€-uBõ]∂‹¯r≈È4&!i¬°ÔrTC»\UÄª,‘¶ÆŒcÉÅ}õJµàt{!Ç/ãOÏ¬≥Ó%û[u‘≈ %WÎ‹A¶°£ÎÉO.©(≠KH◊w”b‰ˇ˝j‘ê≥W±◊}ñ¥ÎKqÑI·R…z.E≈«$≤”[8— —Ãü°:[kˇóq†ò‹kQî¢… §úyz’ÚºÒÑøìåMÒ·ø˝a…ËÔÜfƒ¡⁄øâ—IÏ—D–o!/7∆UﬁAíí√¡Öj3i‹Û·JYxÁ;Jœ8ÜÓÍK÷{yö»‰E◊á´î§5Z€ÛÔùÙÕG|£?ÛØÁJã:e·ﬁ»S QI)2zé:#üZ»ı˛≠®B®y‰C“©Kx¶
+T˝[^÷5P≥˜«ö±˙Ó◊Bˇ‡S°…åÇb]Ωºj ÙÇ£ KËW›û0k(+)ŒPpREˇÁ%îGÖ?C˘±‰[*ugÜªtëÊ¬z∏{)l*¬π86ù@Âê‰r_≈çùZS!ayá¯Ê£D.VôT5geaÉñú¬DπæjT€©˛¡ﬁâJ&,∆Y}¯a8›˝;Õ·›ŸÒ2å‹SÄ˝ÆÕ‰wœÉÿ[vXë ≥&M˘Úà"·nbÌçËf 	ñÁŒwŒf¥å]≤J √j≤¬M,¯√|V¸A⁄LÄ…÷ª*€òØˆ±gãÍº»Ÿ ÀÈQûƒ"Xû™Ω˘~§`ΩAÍªO@)>KS\4Ó°èÊ˙ÊX.xâˆ’	√C(WFBÓój*ôQ3=9)†ﬂÊGpµMB–/B÷'A∞•àB’ã≠Yõ€dXM<ÊÒu@G˚ G∞xü*ßÎ¿>Ê‡ä∂≈N€±Hœmk	î…“6»òóÖ¶}•*O0W;À€ßTÿ-™î6òóÏü]ì˝MÀ¯ŸWzp™⁄}T?9—ƒæè6˙ˇ¯HV>‰e&’#Ä¨∂€„ÛˇXÈK3mVæ∏’P“kÀÚrˆ+ç‰ˇ®∫a«M%töÒQ¶TËëzÃ…Ù*›B¨Êázá97üŸ÷_ÈAW–l©<]2˘Lûò∞j^Â˛éIÂÂÅë#JÜ áÇ>%O|£ãΩ=¯˘˛6¡âÍuGvãB0=r±€ÏU≈nL}ÇõwµºZë˛£º·PîÈ‚Ó“Âù€1ƒgé‹Õπç∞õQ!ph+ ‰â7JïŒŒ˚~¬É˙Vﬂ»•%wm˚Ào[xô„`S·í…ùëã¸wgxÓ=` k∑m\ft‰f9ßHµπ‚ˇ[DêÊ2åüäeBwÄÕÒ¡ú‡w#?»ã–∞/ì-≥R˙⁄éÙ!A"Køª∑˙ßÿ°p
+	%H©'ó(¨º´ÆTùÊ$Ó≤©+Ä/|o^Vﬂ—æMÚJøÍmfc3WHùÁ6ŒÚæ
+mQÔÊë©˚¯˜D⁄µA¸u49â2Ù4õ¥à^·à…>MÆ@-·k›t
+~d°ñipŒz_‚7ñV˙¥iy™õÑ˛ø{ÈP†*B[Â®ı·W4àeo≠!€–?´a∞í#Yÿws¡Î-÷ßöÙˆ2_ï–i/6?¢˚
+)6$õñ˝fg’esùÅ!Ò]¥"†*„ÑOë0™›Î2dWÏ^±úy≤»»õ¢]¶ë	èépﬂæ9 7Îó^w`We·zkLÒÑnòïù‹£_ §‡≤n8\‡ÚêÆÄ˛\¨≥(ÃR/?ëœƒÛñPvi08íÊYvNxØ¸îm⁄Yn∆@& ÒŒ≈dçZçÅt(Ñ◊fı˜–Ex*w›v”à ‰àñÀ°ı‘v©_–^Ë§Ö™Õ*k-÷ne˝•ûñ»¬}g¨Ñ©Lî˛Ïo iÿ‹Íd<€LmÜa†Ên®-S0πÁ(
+ ·•ÏDﬁdmæH	ä'0'»ê2˛ZG∆iHåd3ÿÊ	¸Û¬¥IbRàMóÇW´Ù6Ÿ™„˙ìväî©±
+w[˜˝üÇÑ}‚Rêtç±ö']’e3lò“ÿ>¯@?ÉÛù0hZ;)?˚$}ﬂÜcbcœåÑ˜(ïìó∑±kê‘∂"ÚH-…Bar-48.ToolBarInfoEx]
+Title=Configure
+Buttons=CNBIAAAAAA
+[WorkState_v1_1.DockState.Bar-49]
+BarID=267
+Visible=False
+XPos=5
+YPos=-2
+Docking=True
+MRUDockID=59421
+MRUDockLeftPos=5
+MRUDockTopPos=-2
+MRUDockRightPos=155
+MRUDockBottomPos=734
+MRUFloatStyle=4
+MRUFloatXPos=-2147483648
+MRUFloatYPos=1018
+Style=20372
+ExStyle=3857
+PrevFloating=False
+MDIChild=False
+PctWidth=1000000
+MRUFloatCX=300
+MRUFloatCY=180
+MRUHorzDockCX=300
+MRUHorzDockCY=180
+MRUVertDockCX=150
+MRUVertDockCY=736
+MRUDockingState=0
+DockingStyle=61440
+TypeID=0
+ClassName=PeriphWnd
+WindowName=8051 Controller/Misc
+ResourceID=0
+[WorkState_v1_1.DockState.Bar-50]
+BarID=268
+Visible=False
+XPos=0
+YPos=0
+Docking=True
+MRUDockID=0
+MRUDockLeftPos=0
+MRUDockTopPos=0
+MRUDockRightPos=13572756
+MRUDockBottomPos=13573668
+MRUFloatStyle=4
+MRUFloatXPos=-2147483648
+MRUFloatYPos=1018
+Style=20372
+ExStyle=3857
+PrevFloating=False
+MDIChild=False
+PctWidth=1000000
+MRUFloatCX=300
+MRUFloatCY=180
+MRUHorzDockCX=300
+MRUHorzDockCY=180
+MRUVertDockCX=150
+MRUVertDockCY=180
+MRUDockingState=0
+DockingStyle=61440
+TypeID=0
+ClassName=PeriphWnd
+WindowName=ADC0
+ResourceID=0
+[WorkState_v1_1.DockState.Bar-51]
+BarID=269
+Visible=False
+XPos=0
+YPos=0
+Docking=True
+MRUDockID=0
+MRUDockLeftPos=0
+MRUDockTopPos=0
+MRUDockRightPos=0
+MRUDockBottomPos=1376259
+MRUFloatStyle=4
+MRUFloatXPos=-2147483648
+MRUFloatYPos=1018
+Style=20372
+ExStyle=3857
+PrevFloating=False
+MDIChild=False
+PctWidth=1000000
+MRUFloatCX=300
+MRUFloatCY=180
+MRUHorzDockCX=300
+MRUHorzDockCY=180
+MRUVertDockCX=150
+MRUVertDockCY=180
+MRUDockingState=0
+DockingStyle=61440
+TypeID=0
+ClassName=PeriphWnd
+WindowName=ADC2
+ResourceID=0
+[WorkState_v1_1.DockState.Bar-52]
+BarID=270
+Visible=False
+XPos=0
+YPos=0
+Docking=True
+MRUDockID=0
+MRUDockLeftPos=0
+MRUDockTopPos=0
+MRUDockRightPos=0
+MRUDockBottomPos=1376259
+MRUFloatStyle=4
+MRUFloatXPos=-2147483648
+MRUFloatYPos=1018
+Style=20372
+ExStyle=3857
+PrevFloating=False
+MDIChild=False
+PctWidth=1000000
+MRUFloatCX=300
+MRUFloatCY=180
+MRUHorzDockCX=300
+MRUHorzDockCY=180
+MRUVertDockCX=150
+MRUVertDockCY=180
+MRUDockingState=0
+DockingStyle=61440
+TypeID=0
+ClassName=PeriphWnd
+WindowName=Cache
+ResourceID=0
+[WorkState_v1_1.DockState.Bar-53]
+BarID=271
+Visible=False
+XPos=0
+YPos=0
+Docking=True
+MRUDockID=0
+MRUDockLeftPos=0
+MRUDockTopPos=0
+MRUDockRightPos=0
+MRUDockBottomPos=1376259
+MRUFloatStyle=4
+MRUFloatXPos=-2147483648
+MRUFloatYPos=1018
+Style=20372
+ExStyle=3857
+PrevFloating=False
+MDIChild=False
+PctWidth=1000000
+MRUFloatCX=300
+MRUFloatCY=180
+MRUHorzDockCX=300
+MRUHorzDockCY=180
+MRUVertDockCX=150
+MRUVertDockCY=180
+MRUDockingState=0
+DockingStyle=61440
+TypeID=0
+ClassName=PeriphWnd
+WindowName=Comparators
+ResourceID=0
+[WorkState_v1_1.DockState.Bar-54]
+BarID=272
+Visible=False
+XPos=0
+YPos=0
+Docking=True
+MRUDockID=0
+MRUDockLeftPos=0
+MRUDockTopPos=0
+MRUDockRightPos=0
+MRUDockBottomPos=1376259
+MRUFloatStyle=4
+MRUFloatXPos=-2147483648
+MRUFloatYPos=1018
+Style=20372
+ExStyle=3857
+PrevFloating=False
+MDIChild=False
+PctWidth=1000000
+MRUFloatCX=300
+MRUFloatCY=180
+MRUHorzDockCX=300
+MRUHorzDockCY=180
+MRUVertDockCX=150
+MRUVertDockCY=180
+MRUDockingState=0
+DockingStyle=61440
+TypeID=0
+ClassName=PeriphWnd
+WindowName=DAC
+ResourceID=0
+[WorkState_v1_1.DockState.Bar-55]
+BarID=273
+Visible=False
+XPos=0
+YPos=0
+Docking=True
+MRUDockID=0
+MRUDockLeftPos=0
+MRUDockTopPos=0
+MRUDockRightPos=0
+MRUDockBottomPos=1376259
+MRUFloatStyle=4
+MRUFloatXPos=-2147483648
+MRUFloatYPos=1018
+Style=20372
+ExStyle=3857
+PrevFloating=False
+MDIChild=False
+PctWidth=1000000
+MRUFloatCX=300
+MRUFloatCY=180
+MRUHorzDockCX=300
+MRUHorzDockCY=180
+MRUVertDockCX=150
+MRUVertDockCY=180
+MRUDockingState=0
+DockingStyle=61440
+TypeID=0
+ClassName=PeriphWnd
+WindowName=Flash
+ResourceID=0
+[WorkState_v1_1.DockState.Bar-56]
+BarID=274
+Visible=False
+XPos=0
+YPos=0
+Docking=True
+MRUDockID=0
+MRUDockLeftPos=0
+MRUDockTopPos=0
+MRUDockRightPos=0
+MRUDockBottomPos=1376259
+MRUFloatStyle=4
+MRUFloatXPos=-2147483648
+MRUFloatYPos=1018
+Style=20372
+ExStyle=3857
+PrevFloating=False
+MDIChild=False
+PctWidth=1000000
+MRUFloatCX=300
+MRUFloatCY=180
+MRUHorzDockCX=300
+MRUHorzDockCY=180
+MRUVertDockCX=150
+MRUVertDockCY=180
+MRUDockingState=0
+DockingStyle=61440
+TypeID=0
+ClassName=PeriphWnd
+WindowName=Interrupts
+ResourceID=0
+[WorkState_v1_1.DockState.Bar-57]
+BarID=275
+Visible=False
+XPos=0
+YPos=0
+Docking=True
+MRUDockID=0
+MRUDockLeftPos=0
+MRUDockTopPos=0
+MRUDockRightPos=0
+MRUDockBottomPos=1376259
+MRUFloatStyle=4
+MRUFloatXPos=-2147483648
+MRUFloatYPos=1018
+Style=20372
+ExStyle=3857
+PrevFloating=False
+MDIChild=False
+PctWidth=1000000
+MRUFloatCX=300
+MRUFloatCY=180
+MRUHorzDockCX=300
+MRUHorzDockCY=180
+MRUVertDockCX=150
+MRUVertDockCY=180
+MRUDockingState=0
+DockingStyle=61440
+TypeID=0
+ClassName=PeriphWnd
+WindowName=Oscillators
+ResourceID=0
+[WorkState_v1_1.DockState.Bar-58]
+BarID=276
+Visible=False
+XPos=0
+YPos=0
+Docking=True
+MRUDockID=0
+MRUDockLeftPos=0
+MRUDockTopPos=0
+MRUDockRightPos=0
+MRUDockBottomPos=1376259
+MRUFloatStyle=4
+MRUFloatXPos=-2147483648
+MRUFloatYPos=1018
+Style=20372
+ExStyle=3857
+PrevFloating=False
+MDIChild=False
+PctWidth=1000000
+MRUFloatCX=300
+MRUFloatCY=180
+MRUHorzDockCX=300
+MRUHorzDockCY=180
+MRUVertDockCX=150
+MRUVertDockCY=180
+MRUDockingState=0
+DockingStyle=61440
+TypeID=0
+ClassName=PeriphWnd
+WindowName=PCA
+ResourceID=0
+[WorkState_v1_1.DockState.Bar-59]
+BarID=277
+Visible=False
+XPos=5
+YPos=-2
+Docking=True
+MRUDockID=0
+MRUDockLeftPos=5
+MRUDockTopPos=-2
+MRUDockRightPos=155
+MRUDockBottomPos=734
+MRUFloatStyle=4
+MRUFloatXPos=-2147483648
+MRUFloatYPos=1018
+Style=20372
+ExStyle=3857
+PrevFloating=False
+MDIChild=False
+PctWidth=1000000
+MRUFloatCX=300
+MRUFloatCY=180
+MRUHorzDockCX=300
+MRUHorzDockCY=180
+MRUVertDockCX=150
+MRUVertDockCY=736
+MRUDockingState=0
+DockingStyle=61440
+TypeID=0
+ClassName=PeriphWnd
+WindowName=Ports
+ResourceID=0
+[WorkState_v1_1.DockState.Bar-60]
+BarID=278
+Visible=False
+XPos=0
+YPos=0
+Docking=True
+MRUDockID=0
+MRUDockLeftPos=0
+MRUDockTopPos=0
+MRUDockRightPos=0
+MRUDockBottomPos=1376259
+MRUFloatStyle=4
+MRUFloatXPos=-2147483648
+MRUFloatYPos=1018
+Style=20372
+ExStyle=3857
+PrevFloating=False
+MDIChild=False
+PctWidth=1000000
+MRUFloatCX=300
+MRUFloatCY=180
+MRUHorzDockCX=300
+MRUHorzDockCY=180
+MRUVertDockCX=150
+MRUVertDockCY=180
+MRUDockingState=0
+DockingStyle=61440
+TypeID=0
+ClassName=PeriphWnd
+WindowName=SMBus
+ResourceID=0
+[WorkState_v1_1.DockState.Bar-61]
+BarID=279
+Visible=False
+XPos=0
+YPos=0
+Docking=True
+MRUDockID=0
+MRUDockLeftPos=0
+MRUDockTopPos=0
+MRUDockRightPos=33237
+MRUDockBottomPos=1
+MRUFloatStyle=4
+MRUFloatXPos=-2147483648
+MRUFloatYPos=1018
+Style=20372
+ExStyle=3857
+PrevFloating=False
+MDIChild=False
+PctWidth=1000000
+MRUFloatCX=300
+MRUFloatCY=180
+MRUHorzDockCX=300
+MRUHorzDockCY=180
+MRUVertDockCX=150
+MRUVertDockCY=180
+MRUDockingState=0
+DockingStyle=61440
+TypeID=0
+ClassName=PeriphWnd
+WindowName=SPI Bus
+ResourceID=0
+[WorkState_v1_1.DockState.Bar-62]
+BarID=280
+Visible=False
+XPos=0
+YPos=0
+Docking=True
+MRUDockID=0
+MRUDockLeftPos=0
+MRUDockTopPos=0
+MRUDockRightPos=33237
+MRUDockBottomPos=1
+MRUFloatStyle=4
+MRUFloatXPos=-2147483648
+MRUFloatYPos=1018
+Style=20372
+ExStyle=3857
+PrevFloating=False
+MDIChild=False
+PctWidth=1000000
+MRUFloatCX=300
+MRUFloatCY=180
+MRUHorzDockCX=300
+MRUHorzDockCY=180
+MRUVertDockCX=150
+MRUVertDockCY=180
+MRUDockingState=0
+DockingStyle=61440
+TypeID=0
+ClassName=PeriphWnd
+WindowName=Timers
+ResourceID=0
+[WorkState_v1_1.DockState.Bar-63]
+BarID=281
+Visible=False
+XPos=0
+YPos=0
+Docking=True
+MRUDockID=0
+MRUDockLeftPos=0
+MRUDockTopPos=0
+MRUDockRightPos=33237
+MRUDockBottomPos=1
+MRUFloatStyle=4
+MRUFloatXPos=-2147483648
+MRUFloatYPos=1018
+Style=20372
+ExStyle=3857
+PrevFloating=False
+MDIChild=False
+PctWidth=1000000
+MRUFloatCX=300
+MRUFloatCY=180
+MRUHorzDockCX=300
+MRUHorzDockCY=180
+MRUVertDockCX=150
+MRUVertDockCY=180
+MRUDockingState=0
+DockingStyle=61440
+TypeID=0
+ClassName=PeriphWnd
+WindowName=UART
+ResourceID=0
+[WorkState_v1_1.ToolBarMgr]
+ToolTips=True
+CoolLook=True
+LargeButtons=False
+[WorkState_v1_1.Frames]
+ptn_Child1=MainFrame
+ptn_Child2=ChildFrames
+[WorkState_v1_1.Frames.MainFrame]
+WindowPlacement=MCAAAAAAAAAAAAAABAAAAAAAPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPOEAAAAAAIDAAAAAAHNEAAAAAEHDAAAAA
+Title=Silicon Laboratories IDE - [iop.txt]
+[WorkState_v1_1.Frames.ChildFrames]
+ptn_Child1=Document-0
+ptn_Child2=Document-1
+ptn_Child3=Document-2
+[WorkState_v1_1.Frames.ChildFrames.Document-0]
+ptn_Child1=ViewFrame-0
+[WorkState_v1_1.Frames.ChildFrames.Document-0.ViewFrame-0]
+DocPathName=D:\PROJ\Accuray\Orion\iMOD44i\Code_IOP\iop.c
+DocumentString=Source File
+DocTemplateIndex=0
+WindowPlacement=MCAAAAAAAAAAAAAABAAAAAAAPPPPPPPPPPPPPPPPMPPPPPPPMNPPPPPPLBAAAAAADCAAAAAABDFAAAAABACAAAAA
+IsActiveChildFrame=False
+[WorkState_v1_1.Frames.ChildFrames.Document-1]
+ptn_Child1=ViewFrame-0
+[WorkState_v1_1.Frames.ChildFrames.Document-1.ViewFrame-0]
+DocPathName=D:\PROJ\Accuray\Orion\iMOD44i\Code_IOP\iop.h
+DocumentString=Source File
+DocTemplateIndex=0
+WindowPlacement=MCAAAAAAAAAAAAAABAAAAAAAPPPPPPPPPPPPPPPPMPPPPPPPMNPPPPPPGDAAAAAAGEAAAAAAMEFAAAAAECCAAAAA
+IsActiveChildFrame=False
+[WorkState_v1_1.Frames.ChildFrames.Document-2]
+ptn_Child1=ViewFrame-0
+[WorkState_v1_1.Frames.ChildFrames.Document-2.ViewFrame-0]
+DocPathName=D:\PROJ\Accuray\Orion\iMOD44i\Code_IOP\iop.txt
+DocumentString=Source File
+DocTemplateIndex=0
+WindowPlacement=MCAAAAAACAAAAAAADAAAAAAAPPPPPPPPPPPPPPPPMPPPPPPPMNPPPPPPBFAAAAAAJGAAAAAAHGFAAAAAHECAAAAA
+IsActiveChildFrame=True
+[WorkState_v1_1.ProjectTarget]
+ProjectTarget=SC88F000
+[WorkState_v1_1.WorkSpaceName]
+WorkSpaceName=D:\PROJ\Accuray\Orion\iMOD44i\Code_IOP\IOP.WSP
+[WorkState_v1_1.SerialPort]
+SerialPort=4
+[WorkState_v1_1.StepInc]
+StepInc=0
+[WorkState_v1_1.DisassemblyAutoView]
+DisassemblyAutoView=0
+[WorkState_v1_1.Watch0Base]
+Watch0Base=1
+[WorkState_v1_1.Watch1Base]
+Watch1Base=1
+[WorkState_v1_1.Vendor]
+Vendor=0
+[WorkState_v1_1.Assembler]
+Assembler=C:\Keil\C51\BIN\a51.exe
+[WorkState_v1_1.AssFlag]
+AssFlag=XR GEN DB EP NOMOD51
+[WorkState_v1_1.AssFormat]
+AssFormat=<Executable Name> <Input File(s)> <Flags> 
+[WorkState_v1_1.Compiler]
+Compiler=C:\Keil\C51\BIN\C51.exe
+[WorkState_v1_1.CompFlag]
+CompFlag=DB OE CD IV(0x0C00)
+[WorkState_v1_1.CompFormat]
+CompFormat=<Executable Name> <Input File(s)> <Flags> 
+[WorkState_v1_1.RunOptimizer]
+RunOptimizer=0
+[WorkState_v1_1.Linker]
+Linker=C:\Keil\C51\BIN\bl51.exe
+[WorkState_v1_1.LinkFlag]
+LinkFlag=RS(256) PL(68) PW(78) CODE(0x0C00-0xFBFF) XDATA(0x0000-0x1FFF)
+[WorkState_v1_1.LinkFormat]
+LinkFormat=<Executable Name> <Input File(s)> TO <Output File> <Flags> 
+[WorkState_v1_1.PreprocFlag]
+PreprocFlag=
+[WorkState_v1_1.PreprocFormat]
+PreprocFormat= 
+[WorkState_v1_1.DisList]
+DisList=1
+[WorkState_v1_1.DisOP]
+DisOP=1
+[WorkState_v1_1.ParseErr]
+ParseErr=1
+[WorkState_v1_1.Download]
+Download=0
+[WorkState_v1_1.AutoSave]
+AutoSave=1
+[WorkState_v1_1.UseMake]
+UseMake=0
+[WorkState_v1_1.ErrorFormat]
+ErrorFormat=CS CS CS CS CS LN
+[WorkState_v1_1.ErrorString]
+ErrorString=%s %s %s %s %s %d
+[WorkState_v1_1.MultiDeviceJTAG]
+DevicesAfterTarget=0
+DevicesBeforeTarget=0
+BitsAfterTargetIR=0
+BitsBeforeTargetIR=0
+[WorkState_v1_1.BankingPN]
+BankingPN=32767
+[WorkState_v1_1.OutputFile]
+OutputFile=iop.omf
+[WorkState_v1_1.MakeFile]
+MakeFile=
+[WorkState_v1_1.CExt]
+CExt=.obj
+[WorkState_v1_1.IDEVer]
+IDEVer=2.91
+[WorkState_v1_1.ECProtocol]
+ECProtocol=0
+[WorkState_v1_1.Adapter]
+Adapter=3
+[WorkState_v1_1.USB Adapter Power]
+USB Adapter Power=0
+[WorkState_v1_1.PFiles]
+ptn_Child1=FileName
+[WorkState_v1_1.PFiles.FileName]
+FileName=Startup.a51
+ptn_Child1=FileName
+[WorkState_v1_1.PFiles.FileName.FileName]
+FileName=REGF120.H
+ptn_Child1=FileName
+[WorkState_v1_1.PFiles.FileName.FileName.FileName]
+FileName=iop.c
+ptn_Child1=FileName
+[WorkState_v1_1.PFiles.FileName.FileName.FileName.FileName]
+FileName=iop_CFG.c
+ptn_Child1=FileName
+[WorkState_v1_1.PFiles.FileName.FileName.FileName.FileName.FileName]
+FileName=iop_DBG.c
+ptn_Child1=FileName
+[WorkState_v1_1.PFiles.FileName.FileName.FileName.FileName.FileName.FileName]
+FileName=iop_UART.c
+ptn_Child1=FileName
+[WorkState_v1_1.PFiles.FileName.FileName.FileName.FileName.FileName.FileName.FileName]
+FileName=iop_UART.h
+ptn_Child1=FileName
+[WorkState_v1_1.PFiles.FileName.FileName.FileName.FileName.FileName.FileName.FileName.FileName]
+FileName=iop.h
+ptn_Child1=FileName
+[WorkState_v1_1.PFiles.FileName.FileName.FileName.FileName.FileName.FileName.FileName.FileName.FileName]
+FileName=iop_CFG.h
+ptn_Child1=FileName
+[WorkState_v1_1.PFiles.FileName.FileName.FileName.FileName.FileName.FileName.FileName.FileName.FileName.FileName]
+FileName=iop.txt
+ptn_Child1=FileName
+[WorkState_v1_1.PFiles.FileName.FileName.FileName.FileName.FileName.FileName.FileName.FileName.FileName.FileName.FileName]
+FileName=IOP_SPI.H
+ptn_Child1=FileName
+[WorkState_v1_1.PFiles.FileName.FileName.FileName.FileName.FileName.FileName.FileName.FileName.FileName.FileName.FileName.FileName]
+FileName=IOP_SPI.C
+[WorkState_v1_1.AFiles]
+ptn_Child1=FileName
+[WorkState_v1_1.AFiles.FileName]
+FileName=Startup.a51
+[WorkState_v1_1.CFiles]
+ptn_Child1=FileName
+[WorkState_v1_1.CFiles.FileName]
+FileName=iop.c
+ptn_Child1=FileName
+[WorkState_v1_1.CFiles.FileName.FileName]
+FileName=iop_CFG.c
+ptn_Child1=FileName
+[WorkState_v1_1.CFiles.FileName.FileName.FileName]
+FileName=iop_DBG.c
+ptn_Child1=FileName
+[WorkState_v1_1.CFiles.FileName.FileName.FileName.FileName]
+FileName=iop_UART.c
+ptn_Child1=FileName
+[WorkState_v1_1.CFiles.FileName.FileName.FileName.FileName.FileName]
+FileName=IOP_SPI.C
+[WorkState_v1_1.LFiles]
+ptn_Child1=FileName
+[WorkState_v1_1.LFiles.FileName]
+FileName=Startup.obj
+ptn_Child1=FileName
+[WorkState_v1_1.LFiles.FileName.FileName]
+FileName=iop.obj
+ptn_Child1=FileName
+[WorkState_v1_1.LFiles.FileName.FileName.FileName]
+FileName=iop_CFG.obj
+ptn_Child1=FileName
+[WorkState_v1_1.LFiles.FileName.FileName.FileName.FileName]
+FileName=iop_DBG.obj
+ptn_Child1=FileName
+[WorkState_v1_1.LFiles.FileName.FileName.FileName.FileName.FileName]
+FileName=iop_UART.obj
+ptn_Child1=FileName
+[WorkState_v1_1.LFiles.FileName.FileName.FileName.FileName.FileName.FileName]
+FileName=IOP_SPI.obj
+[WorkState_v1_1.BankMap]
+[WorkState_v1_1.Folders]

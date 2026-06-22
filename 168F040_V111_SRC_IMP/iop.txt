@@ -1,0 +1,42 @@
+Notes on IOP code versions
+===========================
+
+These notes describe recent code version changes for
+the IO Processor on the Accuray iMOD44 Interface
+Board.
+
+
+Updated:   8/13/07   SWT
+
+V1.11 - 12/19/07
+----------------
+TCI IO Processor, 1.11 - 12/19/07 (08:29:xx Dec 19 2007)
+APP Cksum: D345  OK
+Load File: IMP_V111.HEX
+
+Note:  This version requires CCI_V1.02 or later.
+
+
+1) Fixed SPI Comm Bug
+Updated SPI Comm Protocol to deal with very occasional
+read/write errors due to MSB (leading) bit of each
+transfer being unreliable due to z80F91 chip issues.
+Note: Same fix as to CCI IOP.
+
+V1.10  -  8/13/07
+-----------------
+iMOD44 IO Processor, 1.10 - 8/13/07 (08:48:14 Aug 13 2007)
+APP Cksum: C1F8  OK
+
+Changes for iMOD44 version:
+
+1)  Removed DOUT1-4
+2)  Added new DI37-DI40
+3)  Changed defaults:
+/*  CFG_DB_PRT             2  */   0x01,     /* debug printout enable flags */
+/*  CFG_DI_DB_CNT         36  */      5,     /* Digital Input Debounce Count (x1msec) */
+/*  CFG_DB_RATE            0  */    250,     /* debug screen refresh rate */
+
+From CCI Version 1.00
+
+//
